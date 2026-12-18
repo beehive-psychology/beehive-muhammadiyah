@@ -1,0 +1,17 @@
+# Catatan keputusan
+
+Format: ID, tanggal, keputusan, alasan, status. Keputusan baru ditambah di bawah; yang berubah ditandai "digantikan oleh".
+
+| ID | Tanggal | Keputusan | Alasan | Status |
+|---|---|---|---|---|
+| D-001 | 2026-12-18 | Framework **Vue 3 + Vite**, JavaScript (bukan TypeScript) | Dipilih pengguna; cocok untuk dashboard reaktif; build statis | Disetujui pengguna |
+| D-002 | 2026-12-18 | Tidak ada backend; akar repo = aplikasi, tanpa folder `frontend/` | Proyek murni statis (tanpa API/database) | Disetujui pengguna |
+| D-003 | 2026-12-18 | **Desain tidak berubah** selama migrasi; redesign ditunda | Pengguna ingin yakin isi dan fitur sama persis | Disetujui pengguna |
+| D-004 | 2026-12-18 | Bukti paritas tingkat **Lengkap** (otomatis lama vs baru) | Pilihan pengguna | Disetujui pengguna |
+| D-005 | 2026-12-18 | Dua halaman (`index.html`, `demo.html`) tanpa Vue Router | QR/tautan `demo.html#daftar` yang sudah dibagikan tetap berlaku; server tanpa aturan rewrite | Diterima (pengguna melanjutkan setelah membaca PRD) |
+| D-006 | 2026-12-18 | Baseline paritas **dibuat ulang dari tag `v1-legacy`**, bukan dikomit sebagai gambar. Yang dikomit: skrip, `texts.json`, `hashes.json`, `errors.json`. `legacy/` dan gambar di `.gitignore` | Gambar 15 MB menggembungkan riwayat git; hasil terbukti deterministik (dua run identik 132/132 teks, 13/13 unduhan, 67/67 gambar) | Diterapkan |
+| D-007 | 2026-12-18 | Tes paritas memakai **Chrome sistem** (`--chrome` untuk mengganti) | Chromium bawaan Playwright di mesin ini tidak lengkap | Diterapkan |
+| D-008 | 2026-12-18 | Server statis `scripts/serve-static.mjs` (tanpa dependensi), port 4173 untuk lama **dan** baru | Origin sama membuat tautan/QR identik saat dibandingkan | Diterapkan |
+| D-009 | 2026-12-18 | `.claude/` diabaikan git sementara | Alat lokal; pengguna belum memutuskan | **Terbuka** (PRD bagian 11 no. 3) |
+| D-010 | 2026-12-18 | Tidak ada penunjuk `AGENTS.md`/`CLAUDE.md` di akar repo dulu; dokumen ada di `docs/AGENTS.md` sesuai permintaan | Menunggu keputusan pengguna | **Terbuka** (PRD bagian 11 no. 2) |
+| D-011 | 2026-12-18 | `favicon.ico` yang tidak ada di situs lama **tidak** diperbaiki selama migrasi | Menjaga paritas; ditinjau di tahap meta/SEO | Ditunda |
