@@ -27,24 +27,24 @@ Sumber: pembacaan seluruh kode situs lama (`v1-legacy`). Kolom **Bukti baseline*
 ## Dashboard demo (`demo.html`)
 | ID | Fitur | Bukti baseline | Status |
 |---|---|---|---|
-| D-01 | Login simulasi, tampil/sembunyi sandi, masuk, keluar | `demo-*-login`, `demo-*-pass-type`, `demo-*-logout` | - |
-| D-02 | Tema terang/gelap tersimpan | `demo-*-login-dark`, `demo-*-home-dark` | - |
-| D-03 | Daftar sesi: filter Semua/Berlangsung/Belum dimulai/Selesai; 4 kartu sesi | `demo-*-home`, `demo-*-home-tab-1..3` | - |
-| D-04 | Pantau siswa: cari, filter kelas dan status, tabel progres | `demo-*-detail`, `-search`, `-grade`, `-status` | - |
-| D-05 | Simulasi: mulai, jeda, lanjutkan, kecepatan 1x-2x-4x, ulangi, selesai | `demo-*-sim-1..20`, `-paused`, `-speed`, `-sim-end` | - |
-| D-06 | Tur dashboard 6 langkah | `demo-*-tour-0..5` | - |
-| D-07 | Laporan siswa (modal) setelah selesai | `demo-*-report-modal` | - |
-| D-08 | Tab Belum daftar | `demo-*-belum-daftar` | - |
-| D-09 | Tab Kehadiran: nomor peserta, validasi, tombol hadir/batal | `demo-*-hadir-1`, `-hadir-bad`, `-hadir-2` | - |
-| D-10 | Tab Tautan pendaftaran: salin, bagikan, QR, QR layar penuh, poster PNG | `demo-*-share`, `-share-link`, `-qr`, `-qr-full`, `-poster.png` | - |
-| D-11 | Unduh Excel (4 jenis: pantauan awal/akhir, daftar peserta, hasil sesi) | `demo-*-roster-awal/akhir.xlsx`, `-future.xlsx`, `-past.xlsx` | - |
-| D-12 | Sesi contoh "akan datang": checklist persiapan tersimpan di sesi | `demo-*-future`, `-prep` | - |
-| D-13 | Sesi contoh "selesai": 24 siswa, laporan individual, pembaca laporan penuh | `demo-*-past`, `-school-report`, `-school-reader` | - |
-| D-14 | Sesi MHCU: rekap kebutuhan kelompok + contoh laporan | `demo-*-mhcu` | - |
-| D-15 | Atur ulang demo | `demo-*-reset` | - |
-| D-16 | Pendaftaran `demo.html#daftar` + kartu peserta | `demo-*-daftar`, `demo-*-kartu` | - |
-| D-17 | Sinkronisasi antar tab lewat `storage` | `demo-*-sync-b` | - |
-| D-18 | Responsif 1440 dan 390 px | `demo-desktop/mobile-*` | - |
+| D-01 | Login simulasi, tampil/sembunyi sandi, masuk, keluar | `demo-*-login`, `demo-*-pass-type`, `demo-*-logout` | lulus (paritas 2026-12-18) |
+| D-02 | Tema terang/gelap tersimpan | `demo-*-login-dark`, `demo-*-home-dark` | lulus (paritas 2026-12-18) |
+| D-03 | Daftar sesi: filter Semua/Berlangsung/Belum dimulai/Selesai; 4 kartu sesi | `demo-*-home`, `demo-*-home-tab-1..3` | lulus (paritas 2026-12-18) |
+| D-04 | Pantau siswa: cari, filter kelas dan status, tabel progres | `demo-*-detail`, `-search`, `-grade`, `-status` | lulus (paritas 2026-12-18) |
+| D-05 | Simulasi: mulai, jeda, lanjutkan, kecepatan 1x-2x-4x, ulangi, selesai | `demo-*-sim-1..20`, `-paused`, `-speed`, `-sim-end` | lulus (paritas 2026-12-18) |
+| D-06 | Tur dashboard 6 langkah | `demo-*-tour-0..5` | lulus (paritas 2026-12-18) |
+| D-07 | Laporan siswa (modal) setelah selesai | `demo-*-report-modal` | lulus (paritas 2026-12-18) |
+| D-08 | Tab Belum daftar | `demo-*-belum-daftar` | lulus (paritas 2026-12-18) |
+| D-09 | Tab Kehadiran: nomor peserta, validasi, tombol hadir/batal | `demo-*-hadir-1`, `-hadir-bad`, `-hadir-2` | lulus (paritas 2026-12-18) |
+| D-10 | Tab Tautan pendaftaran: salin, bagikan, QR, QR layar penuh, poster PNG | `demo-*-share`, `-share-link`, `-qr`, `-qr-full`, `-poster.png` | lulus (paritas 2026-12-18) |
+| D-11 | Unduh Excel (4 jenis: pantauan awal/akhir, daftar peserta, hasil sesi) | `demo-*-roster-awal/akhir.xlsx`, `-future.xlsx`, `-past.xlsx` | lulus (paritas 2026-12-18) |
+| D-12 | Sesi contoh "akan datang": checklist persiapan tersimpan di sesi | `demo-*-future`, `-prep` | lulus (paritas 2026-12-18) |
+| D-13 | Sesi contoh "selesai": 24 siswa, laporan individual, pembaca laporan penuh | `demo-*-past`, `-school-report`, `-school-reader` | lulus (paritas 2026-12-18) |
+| D-14 | Sesi MHCU: rekap kebutuhan kelompok + contoh laporan | `demo-*-mhcu` | lulus (paritas 2026-12-18) |
+| D-15 | Atur ulang demo | `demo-*-reset` | lulus (paritas 2026-12-18) |
+| D-16 | Pendaftaran `demo.html#daftar` + kartu peserta | `demo-*-daftar`, `demo-*-kartu` | lulus (paritas 2026-12-18) |
+| D-17 | Sinkronisasi antar tab lewat `storage` | `demo-*-sync-b` | lulus (paritas 2026-12-18) |
+| D-18 | Responsif 1440 dan 390 px | `demo-desktop/mobile-*` | lulus (paritas 2026-12-18) |
 
 ## Di luar cakupan bukti otomatis (cek manual saat porting)
 - Tombol Bagikan (`navigator.share`) dan Salin tautan (`clipboard`) bergantung peramban dan HTTPS.

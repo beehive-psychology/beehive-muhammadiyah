@@ -139,7 +139,7 @@ beehive-muhammadiyah/
 | 2 | Ekstrak aset `laporan.js` ke `public/laporan/` (verifikasi hash) | **Selesai** (149 aset + 2 sampul, byte terverifikasi, 4 tes) |
 | 3 | Data ke `src/data` + `lib/format.js`, tes data | **Selesai** (18 tes, termasuk perbandingan dengan `data.js` lama) |
 | 4 | Porting halaman laporan per komponen + tes paritas | **Selesai**: teks 50/50, gambar 40/40, 0 galat; rincian di [PARITY-REPORT.md](PARITY-REPORT.md) |
-| 5 | Porting dashboard demo (store, simulasi, dialog, Excel, QR) | Belum |
+| 5 | Porting dashboard demo (store, simulasi, dialog, Excel, QR) | Selesai |
 | 6 | Rapikan CSS, pertahankan cetak | Belum |
 | 7 | `DEPLOY.md`, contoh konfigurasi, README, hapus `legacy/` | Belum |
 

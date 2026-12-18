@@ -143,7 +143,7 @@ for (const vp of ONLY === 'index' ? [] : ['desktop', 'mobile']) {
   await download(page, () => click('Unduh daftar peserta'), `${p}-future.xlsx`)
   await click('Semua sesi'); await page.locator('.open').nth(2).click(); await text(page, `${p}-past`, 'main'); if (vp === 'desktop') await full(page, `${p}-past`)
   await download(page, () => click('Unduh Excel'), `${p}-past.xlsx`)
-  await page.locator('[onclick^="schoolReport"]').first().click(); await shot(page.locator('#modal'), `${p}-school-report`); await text(page, `${p}-school-report`, '#modal')
+  await page.locator('#sampleList button').first().click(); await shot(page.locator('#modal'), `${p}-school-report`); await text(page, `${p}-school-report`, '#modal')
   await page.locator('#modal a[download]').first().click({ trial: true }).catch(() => {}); await page.getByRole('button', { name: 'Lihat laporan lengkap' }).click(); await shot(page.locator('#reader'), `${p}-school-reader`); await page.click('[aria-label="Tutup pratinjau"]'); await page.locator('#modal .close').click().catch(() => {})
   await click('Semua sesi'); await page.locator('.open').nth(3).click(); await text(page, `${p}-mhcu`, 'main'); if (vp === 'desktop') await full(page, `${p}-mhcu`)
   await click('Semua sesi'); await click('Atur ulang demo'); texts[`${p}-reset`] = clean(await page.locator('#toast').innerText())

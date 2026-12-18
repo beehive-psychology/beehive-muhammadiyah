@@ -9,7 +9,7 @@ Dokumen kerja untuk siapa pun (manusia atau agen AI) yang mengubah repo ini. Bac
 - Dideploy oleh admin pihak lain sebagai file statis (folder `dist/` hasil build).
 
 ## 2. Status saat ini (per 2026-12-18)
-Migrasi dari HTML + JS global ke **Vue 3 + Vite (JavaScript)**. Fase 0-4 selesai (paritas, scaffold, aset, data, halaman laporan); Fase 5 (dashboard demo) berikutnya. Sudah ada:
+Migrasi dari HTML + JS global ke **Vue 3 + Vite (JavaScript)**. Fase 0-5 selesai (paritas, scaffold, aset, data, halaman laporan, dashboard demo); Fase 6 (rapikan CSS) berikutnya. Sudah ada:
 - cabang `migrasi-vue`, tag `v1-legacy` (commit awal = situs lama);
 - `legacy/` = salinan situs lama dari tag (**baca saja**, tidak dikomit, dibuat dengan `npm run legacy:prepare`);
 - `tests/parity/` = `capture.mjs` (penangkap), `compare.mjs` (pembanding), `baseline/` (teks, hash, galat dikomit; gambar dibuat ulang);
