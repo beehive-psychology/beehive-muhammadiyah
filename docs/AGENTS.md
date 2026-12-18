@@ -9,11 +9,11 @@ Dokumen kerja untuk siapa pun (manusia atau agen AI) yang mengubah repo ini. Bac
 - Dideploy oleh admin pihak lain sebagai file statis (folder `dist/` hasil build).
 
 ## 2. Status saat ini (per 2026-12-18)
-Migrasi dari HTML + JS global ke **Vue 3 + Vite (JavaScript)**. Fase 0 (bukti paritas) **selesai**; Fase 1 (scaffold) berikutnya. Sudah ada:
+Migrasi dari HTML + JS global ke **Vue 3 + Vite (JavaScript)**. Fase 0-4 selesai (paritas, scaffold, aset, data, halaman laporan); Fase 5 (dashboard demo) berikutnya. Sudah ada:
 - cabang `migrasi-vue`, tag `v1-legacy` (commit awal = situs lama);
 - `legacy/` = salinan situs lama dari tag (**baca saja**, tidak dikomit, dibuat dengan `npm run legacy:prepare`);
 - `tests/parity/` = `capture.mjs` (penangkap), `compare.mjs` (pembanding), `baseline/` (teks, hash, galat dikomit; gambar dibuat ulang);
-- belum ada kode Vue. Status tiap fase ada di [PRD.md](PRD.md) bagian 12.
+- halaman laporan sudah berupa komponen Vue dan lulus paritas; `demo.html` masih placeholder. Status tiap fase ada di [PRD.md](PRD.md) bagian 12; hasil paritas di [PARITY-REPORT.md](PARITY-REPORT.md).
 
 ## 3. Peta repo
 Saat ini (situs lama, di akar dan di `legacy/`):
@@ -30,7 +30,7 @@ Saat ini (situs lama, di akar dan di `legacy/`):
 Target (setelah migrasi): `public/` (aset), `src/{views,components,composables,stores,data,lib,styles}`, `tests/`, `docs/`, `deploy/`. Rinciannya ada di [PRD.md](PRD.md) bagian 6.
 
 ## 4. Perintah
-Perintah build (`dev`, `build`, `test`) belum ada sampai scaffold Vue dibuat. Yang sudah ada:
+Aplikasi: `npm run dev` (pengembangan), `npm run build` (menghasilkan `dist/`), `npm test` (Vitest). Paritas dan situs lama:
 
 ```bash
 npm install                 # sekali; memasang playwright-core, pixelmatch, pngjs
@@ -44,7 +44,7 @@ npm run parity:capture -- --out tests/parity/baseline
 npm run parity:capture -- --out tests/parity/out
 npm run parity:compare -- --a tests/parity/baseline --b tests/parity/out --report tests/parity/report
 ```
-Port 4173 dipakai untuk lama **dan** baru agar tautan/QR identik. Hentikan hanya proses yang Anda mulai sendiri (cari PID: `netstat -ano | grep :4173`). `compare` keluar dengan kode 1 bila ada perbedaan; gambar selisih ada di `tests/parity/report/diff/`.
+Port 4173 dipakai untuk lama **dan** baru agar tautan/QR identik. Hentikan hanya proses yang Anda mulai sendiri (cari PID: `netstat -ano | grep :4173`). Tambahkan `--only index` atau `--only demo` pada `capture`/`compare` untuk menangkap atau membandingkan satu halaman saja. `compare` keluar dengan kode 1 bila ada perbedaan; gambar selisih ada di `tests/parity/report/diff/`.
 
 Catatan lingkungan: Chromium bawaan Playwright di mesin ini tidak lengkap; skrip memakai Chrome sistem (`C:\Program Files\Google\Chrome\Application\chrome.exe`, bisa diganti dengan `--chrome`).
 

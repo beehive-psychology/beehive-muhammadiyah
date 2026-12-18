@@ -8,30 +8,34 @@ import pixelmatch from 'pixelmatch'
 const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i > 0 ? process.argv[i + 1] : d }
 const A = arg('a', 'tests/parity/baseline'), B = arg('b', 'tests/parity/out'), REPORT = arg('report', 'tests/parity/report')
 const MAX = parseFloat(arg('max-diff', '0.001'))
+const ONLY = arg('only', '') // awalan kunci/berkas yang dibandingkan, mis. 'index' atau 'demo'
+const keep = k => !ONLY || k.startsWith(ONLY)
 mkdirSync(join(REPORT, 'diff'), { recursive: true })
 
 const json = (d, f) => JSON.parse(readFileSync(join(d, f), 'utf8'))
 const result = { texts: [], hashes: [], errors: [], shots: [], summary: {} }
 
 // teks
-const ta = json(A, 'texts.json'), tb = json(B, 'texts.json')
+const pick = o => Object.fromEntries(Object.entries(o).filter(([k]) => keep(k)))
+const ta = pick(json(A, 'texts.json')), tb = pick(json(B, 'texts.json'))
 for (const k of new Set([...Object.keys(ta), ...Object.keys(tb)])) {
   if (!(k in tb)) result.texts.push({ key: k, issue: 'hilang di baru' })
   else if (!(k in ta)) result.texts.push({ key: k, issue: 'tambahan di baru' })
   else if (ta[k] !== tb[k]) result.texts.push({ key: k, issue: 'beda', lama: ta[k].slice(0, 300), baru: tb[k].slice(0, 300) })
 }
 // hash unduhan
-const ha = json(A, 'hashes.json'), hb = json(B, 'hashes.json')
+const ha = pick(json(A, 'hashes.json')), hb = pick(json(B, 'hashes.json'))
 for (const k of new Set([...Object.keys(ha), ...Object.keys(hb)])) {
   if (JSON.stringify(ha[k]) !== JSON.stringify(hb[k])) result.hashes.push({ key: k, lama: ha[k], baru: hb[k] })
 }
 // galat
-const ea = json(A, 'errors.json'), eb = json(B, 'errors.json')
+const inScope = e => !ONLY || e.includes(ONLY === 'index' ? '/index.html' : '/demo.html')
+const ea = json(A, 'errors.json').filter(inScope), eb = json(B, 'errors.json').filter(inScope)
 result.errors = eb.filter(e => !ea.includes(e))
 
 // piksel
 const dirA = join(A, 'shots'), dirB = join(B, 'shots')
-const files = new Set([...readdirSync(dirA), ...readdirSync(dirB)])
+const files = new Set([...readdirSync(dirA), ...readdirSync(dirB)].filter(keep))
 for (const f of [...files].sort()) {
   if (!existsSync(join(dirB, f))) { result.shots.push({ file: f, issue: 'hilang di baru' }); continue }
   if (!existsSync(join(dirA, f))) { result.shots.push({ file: f, issue: 'tambahan di baru' }); continue }

@@ -135,10 +135,10 @@ beehive-muhammadiyah/
 | Fase | Isi | Status |
 |---|---|---|
 | 0 | Bukti paritas: tag, `legacy/`, inventaris fitur, skrip baseline | **Selesai** (2026-12-18): tag `v1-legacy`; `capture.mjs` + `compare.mjs`; baseline 132 teks, 13 unduhan, 67 gambar; dua run berurutan identik 100%; [FEATURE-INVENTORY.md](FEATURE-INVENTORY.md) dan [DECISIONS.md](DECISIONS.md) dibuat |
-| 1 | Scaffold Vite + Vue + Pinia + Vitest, `.gitignore`, `.editorconfig` | Belum |
-| 2 | Ekstrak aset `laporan.js` ke `public/laporan/` (verifikasi hash) | Belum |
-| 3 | Data ke `src/data` + `lib/format.js`, tes data | Belum |
-| 4 | Porting halaman laporan per komponen + tes paritas | Belum |
+| 1 | Scaffold Vite + Vue + Pinia + Vitest, `.gitignore`, `.editorconfig` | **Selesai** (2026-12-18) |
+| 2 | Ekstrak aset `laporan.js` ke `public/laporan/` (verifikasi hash) | **Selesai** (149 aset + 2 sampul, byte terverifikasi, 4 tes) |
+| 3 | Data ke `src/data` + `lib/format.js`, tes data | **Selesai** (18 tes, termasuk perbandingan dengan `data.js` lama) |
+| 4 | Porting halaman laporan per komponen + tes paritas | **Selesai**: teks 50/50, gambar 40/40, 0 galat; rincian di [PARITY-REPORT.md](PARITY-REPORT.md) |
 | 5 | Porting dashboard demo (store, simulasi, dialog, Excel, QR) | Belum |
 | 6 | Rapikan CSS, pertahankan cetak | Belum |
 | 7 | `DEPLOY.md`, contoh konfigurasi, README, hapus `legacy/` | Belum |

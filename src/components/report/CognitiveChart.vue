@@ -1,0 +1,31 @@
+<script setup>
+import { computed, onMounted, onBeforeUnmount } from 'vue'
+import ReadingNote from './ReadingNote.vue'
+import { schools, counts, tests, registered, iq, categories, groupLevel } from '../../data/schools.js'
+import { groupTotal } from '../../data/summary.js'
+import { readingNotes } from '../../data/narrative.js'
+import { angkaId, persen } from '../../lib/format.js'
+import { level, tableMode } from '../../composables/useCognitiveFilter.js'
+
+const colors = ['#1c63be', '#dedfe2', '#cd383d']
+const levelOptions = ['Semua jenjang', 'SD / MI', 'SMP', 'SMA', 'SMK']
+const allGroups = counts.map((_, i) => i)
+const total = i => groupTotal(i)
+const visible = computed(() => allGroups.filter(i => !level.value || groupLevel[i] + 1 === level.value))
+const tableCells = i => [schools[i], tests[i], registered[i], total(i), ...counts[i], iq[i]]
+const barStyle = (n, j) => 'flex:' + n + ';min-width:0;font-size:clamp(9px,1vw,13px);background:' + colors[j] + ';color:' + (j === 1 ? '#192539' : 'white')
+
+// Saat dicetak, tabel lengkap (#full) ikut tampil dan filter dikembalikan ke semua jenjang; dipulihkan setelah cetak.
+let previous
+const beforePrint = () => { previous = [level.value, tableMode.value]; level.value = 0; tableMode.value = false }
+const afterPrint = () => { if (previous) [level.value, tableMode.value] = previous }
+onMounted(() => { addEventListener('beforeprint', beforePrint); addEventListener('afterprint', afterPrint) })
+onBeforeUnmount(() => { removeEventListener('beforeprint', beforePrint); removeEventListener('afterprint', afterPrint) })
+</script>
+
+<template>
+<section id=kognitif><div class=flex><h2>Tingkat kognitif per sekolah</h2><div class="tabs"><button id="graph" :aria-pressed="String(!tableMode)" @click="tableMode = false">Grafik</button><button id="grid" :aria-pressed="String(tableMode)" @click="tableMode = true">Tabel</button></div></div>
+<p>Alat tes dan norma berbeda antarjenjang. Baca distribusi tiap kelompok tanpa memeringkat sekolah.</p>
+<div class="flex tools"><select id="level" aria-label="Filter jenjang" @change="level = $event.target.selectedIndex"><option v-for="(name, i) in levelOptions" :key="name" :value="i === 0 ? '' : undefined" :selected="level === i">{{ name }}</option></select><div id="legend" :style="{ display: tableMode ? 'none' : 'flex' }"><div v-for="(name, i) in categories" :key="name"><i :style="{ background: colors[i] }"></i>{{ name }}</div></div></div><div id="chart"><table v-if="tableMode"><tbody><tr><th>Kelompok</th><th>Alat</th><th>Terdaftar</th><th>Dievaluasi</th><th>Atas</th><th>Rata-rata</th><th>Bawah</th><th>Rerata IQ</th></tr><tr v-for="i in visible" :key="i"><td v-for="(cell, c) in tableCells(i)" :key="c">{{ cell }}</td></tr></tbody></table><template v-else><div v-for="i in visible" :key="i" class="row"><div>{{ schools[i] }}<em>{{ angkaId(total(i)) }} hasil · {{ tests[i] }}</em></div><div class="bar"><template v-for="(n, j) in counts[i]" :key="j"><span v-if="n" :title="categories[j] + ' · ' + n + ' hasil · ' + persen(n, total(i)) + '%'" :style="barStyle(n, j)" :aria-label="categories[j] + ' ' + persen(n, total(i)) + '%'"><b>{{ persen(n, total(i)) }}%</b></span></template></div></div></template></div><div id="full"><table><tbody><tr><th>Kelompok</th><th>Alat</th><th>Terdaftar</th><th>Dievaluasi</th><th>Atas</th><th>Rata-rata</th><th>Bawah</th><th>Rerata IQ</th></tr><tr v-for="i in allGroups" :key="i"><td v-for="(cell, c) in tableCells(i)" :key="c">{{ cell }}</td></tr></tbody></table></div>
+<details><summary>Cara membaca kategori kognitif</summary>Atas mencakup IQ ≥ 110 atau CPM Grade I–II. Rata-rata mencakup IQ 90–109 atau Grade III. Bawah mencakup IQ di bawah 90 atau Grade IV–V. Persentase dibulatkan. SD Muhammadiyah Plus menyumbang {{ angkaId(groupTotal(0)) }} hasil sehingga sangat memengaruhi angka keseluruhan.</details><ReadingNote :note="readingNotes.cognitive" /></section>
+</template>

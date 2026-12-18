@@ -1,28 +1,28 @@
 # Inventaris fitur (harus tetap sama setelah migrasi)
 
-Sumber: pembacaan seluruh kode situs lama (`v1-legacy`). Kolom **Bukti baseline** menunjuk kunci di `tests/parity/baseline/texts.json` (teks), `hashes.json` (unduhan), dan nama gambar di `shots/` (dibuat ulang dengan `npm run parity:capture`). Kolom **Status** diisi saat porting: `-` belum diuji, `lulus`, `gagal`.
+Sumber: pembacaan seluruh kode situs lama (`v1-legacy`). Kolom **Bukti baseline** menunjuk kunci di `tests/parity/baseline/texts.json` (teks), `hashes.json` (unduhan), dan nama gambar di `shots/` (dibuat ulang dengan `npm run parity:capture`). Kolom **Status** diisi saat porting: `-` belum diuji, `lulus`, `gagal`. Hasil paritas laporan: 50/50 teks identik, 40/40 gambar lolos (39 identik per piksel; `index-desktop-print` selisih 0,001%), 11 halaman cetak sama, 0 galat konsol.
 
 ## Halaman laporan (`index.html`)
 | ID | Fitur | Bukti baseline | Status |
 |---|---|---|---|
-| R-01 | Header: nav 7 tautan, tautan Dashboard demo, tombol Cetak PDF | `index-*-nav`, `index-*-full` | - |
-| R-02 | Nav aktif mengikuti scroll (termasuk di dasar halaman) | `index-desktop-nav-active` | - |
-| R-03 | Bilah progres scroll | `index-desktop-progress` | - |
-| R-04 | Cincin radial 3 kategori, klik/tombol memilih, angka persen + jumlah hasil | `index-desktop-ring-0..2` (png + teks) | - |
-| R-05 | Angka ringkasan 1.544 siswa dan 1.638 hasil | `index-desktop-ring-0.png`, `index-desktop-main` | - |
-| R-06 | Distribusi jenjang (4 baris); klik memilih filter dan menggulir ke Kognitif | `index-desktop-jenjang-click`, `index-desktop-jenjang-level` | - |
-| R-07 | Grafik batang bertumpuk per sekolah dengan tooltip, legenda, filter jenjang (5 opsi) | `index-desktop-level-0..4` | - |
-| R-08 | Tampilan Tabel (kolom Kelompok, Alat, Terdaftar, Dievaluasi, Atas, Rata-rata, Bawah, Rerata IQ) | `index-desktop-table` | - |
-| R-09 | Kesinambungan lintas jenjang: 3 bab, grafik kolom kelas (hijau CPM, biru CFIT), tabel asal siswa, tabel Tes 1/Tes 2, bar bakat | `index-desktop-story`, `index-desktop-analisis` | - |
-| R-10 | Matriks RIASEC berwarna (heatmap) + pemilih 7 kelompok + profil + kotak "Makna bagi sekolah" dinamis | `index-desktop-interest-0..6` | - |
-| R-11 | Matriks SDQ + pemilih 3 kelompok + skala + kotak makna dinamis | `index-desktop-sdq-0..2` | - |
-| R-12 | Rencana 90 hari: 3 fokus (tab), 3 langkah, keputusan sekolah | `index-desktop-plan-0..2` | - |
-| R-13 | Kotak "Makna bagi sekolah" statis (Kognitif + 3 bab) dengan tautan ke rencana yang sesuai | `index-desktop-main` | - |
-| R-14 | Contoh laporan SMA dan MHCU: kartu sampul, "Lihat laporan", "Unduh PDF" | `index-*-full` | - |
-| R-15 | Pembaca laporan: halaman maju/mundur, tombol panah keyboard, zoom 50-250%, tutup, cetak | `index-*-reader-SMA-01-1..5`, `index-*-reader-MHCU-1..4`, `*-zoom`, `*-key` | - |
-| R-16 | Panduan, temuan strategis, catatan data, penutup kontak (WhatsApp, email, situs, QR) | `index-desktop-main` | - |
-| R-17 | Cetak A4: tabel penuh otomatis, 11 halaman | `index-desktop-print.png`, `index-pdf-pages` | - |
-| R-18 | Responsif 1440, 768, 390 px | `index-desktop/tablet/mobile-full` | - |
+| R-01 | Header: nav 7 tautan, tautan Dashboard demo, tombol Cetak PDF | `index-*-nav`, `index-*-full` | lulus (paritas 2026-12-18) |
+| R-02 | Nav aktif mengikuti scroll (termasuk di dasar halaman) | `index-desktop-nav-active` | lulus (paritas 2026-12-18) |
+| R-03 | Bilah progres scroll | `index-desktop-progress` | lulus (paritas 2026-12-18) |
+| R-04 | Cincin radial 3 kategori, klik/tombol memilih, angka persen + jumlah hasil | `index-desktop-ring-0..2` (png + teks) | lulus (paritas 2026-12-18) |
+| R-05 | Angka ringkasan 1.544 siswa dan 1.638 hasil | `index-desktop-ring-0.png`, `index-desktop-main` | lulus (paritas 2026-12-18) |
+| R-06 | Distribusi jenjang (4 baris); klik memilih filter dan menggulir ke Kognitif | `index-desktop-jenjang-click`, `index-desktop-jenjang-level` | lulus (paritas 2026-12-18) |
+| R-07 | Grafik batang bertumpuk per sekolah dengan tooltip, legenda, filter jenjang (5 opsi) | `index-desktop-level-0..4` | lulus (paritas 2026-12-18) |
+| R-08 | Tampilan Tabel (kolom Kelompok, Alat, Terdaftar, Dievaluasi, Atas, Rata-rata, Bawah, Rerata IQ) | `index-desktop-table` | lulus (paritas 2026-12-18) |
+| R-09 | Kesinambungan lintas jenjang: 3 bab, grafik kolom kelas (hijau CPM, biru CFIT), tabel asal siswa, tabel Tes 1/Tes 2, bar bakat | `index-desktop-story`, `index-desktop-analisis` | lulus (paritas 2026-12-18) |
+| R-10 | Matriks RIASEC berwarna (heatmap) + pemilih 7 kelompok + profil + kotak "Makna bagi sekolah" dinamis | `index-desktop-interest-0..6` | lulus (paritas 2026-12-18) |
+| R-11 | Matriks SDQ + pemilih 3 kelompok + skala + kotak makna dinamis | `index-desktop-sdq-0..2` | lulus (paritas 2026-12-18) |
+| R-12 | Rencana 90 hari: 3 fokus (tab), 3 langkah, keputusan sekolah | `index-desktop-plan-0..2` | lulus (paritas 2026-12-18) |
+| R-13 | Kotak "Makna bagi sekolah" statis (Kognitif + 3 bab) dengan tautan ke rencana yang sesuai | `index-desktop-main` | lulus (paritas 2026-12-18) |
+| R-14 | Contoh laporan SMA dan MHCU: kartu sampul, "Lihat laporan", "Unduh PDF" | `index-*-full` | lulus (paritas 2026-12-18) |
+| R-15 | Pembaca laporan: halaman maju/mundur, tombol panah keyboard, zoom 50-250%, tutup, cetak | `index-*-reader-SMA-01-1..5`, `index-*-reader-MHCU-1..4`, `*-zoom`, `*-key` | lulus (paritas 2026-12-18) |
+| R-16 | Panduan, temuan strategis, catatan data, penutup kontak (WhatsApp, email, situs, QR) | `index-desktop-main` | lulus (paritas 2026-12-18) |
+| R-17 | Cetak A4: tabel penuh otomatis, 11 halaman | `index-desktop-print.png`, `index-pdf-pages` | lulus (paritas 2026-12-18) |
+| R-18 | Responsif 1440, 768, 390 px | `index-desktop/tablet/mobile-full` | lulus (paritas 2026-12-18) |
 
 ## Dashboard demo (`demo.html`)
 | ID | Fitur | Bukti baseline | Status |

@@ -11,6 +11,7 @@ const BASE = arg('base', 'http://localhost:4173')
 const OUT = arg('out', 'tests/parity/out')
 const INDEX = arg('index', '/index.html')
 const DEMO = arg('demo', '/demo.html')
+const ONLY = arg('only', '') // 'index' atau 'demo' untuk menangkap sebagian saja
 const CHROME = arg('chrome', 'C:/Program Files/Google/Chrome/Application/chrome.exe')
 const SHOTS = join(OUT, 'shots'), DL = join(OUT, 'downloads')
 mkdirSync(SHOTS, { recursive: true }); mkdirSync(DL, { recursive: true })
@@ -36,8 +37,13 @@ async function open(vp, path, { clock = false, storage } = {}) {
   return { ctx, page }
 }
 const clean = s => s.replace(/\s+/g, ' ').trim()
-async function shot(target, name) { await target.screenshot({ path: join(SHOTS, name + '.png') }) }
-async function full(page, name) { await page.screenshot({ path: join(SHOTS, name + '.png'), fullPage: true }) }
+// Menunggu scroll dan penanganan event scroll selesai agar hasil tidak bergantung pada kecepatan halaman.
+const settle = page => page.evaluate(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(r, 80)))))
+async function shot(target, name) {
+  await target.scrollIntoViewIfNeeded(); await settle(target.page())
+  await target.screenshot({ path: join(SHOTS, name + '.png') })
+}
+async function full(page, name) { await settle(page); await page.screenshot({ path: join(SHOTS, name + '.png'), fullPage: true }) }
 async function text(page, name, sel) { texts[name] = clean(await page.locator(sel).first().innerText()) }
 async function download(page, trigger, name) {
   const [d] = await Promise.all([page.waitForEvent('download'), trigger()])
@@ -46,7 +52,7 @@ async function download(page, trigger, name) {
 }
 
 // ---------- LAPORAN (index) ----------
-for (const vp of Object.keys(VP)) {
+for (const vp of ONLY === 'demo' ? [] : Object.keys(VP)) {
   const { ctx, page } = await open(vp, INDEX)
   const p = `index-${vp}`
   await full(page, `${p}-full`)
@@ -94,7 +100,7 @@ for (const vp of Object.keys(VP)) {
 
 // ---------- DEMO ----------
 const num = s => s.replace(/\D+/g, ' ').trim()
-for (const vp of ['desktop', 'mobile']) {
+for (const vp of ONLY === 'index' ? [] : ['desktop', 'mobile']) {
   const p = `demo-${vp}`
   const { ctx, page } = await open(vp, DEMO, { clock: true })
   const click = (name, o = {}) => page.getByRole('button', { name, ...o }).first().click()
