@@ -1,606 +1,606 @@
 {
  "mhcu/MHCU-1.webp": {
-  "bytes": 54594,
-  "sha256": "52d462a6c824e9280ea451c0b3818fccac395544da993034ad1b43fb49f88361"
+  "bytes": 37180,
+  "sha256": "76835ab39eed56461b206f59d91956a72e25f3dd9c7fb13a13583eee08e7dcce"
  },
  "mhcu/MHCU-2.webp": {
-  "bytes": 66412,
-  "sha256": "5daa172325acd7035af8a2af1dfb7412ec5cee99f851dcfa419c505e72eadc96"
+  "bytes": 47280,
+  "sha256": "37963900506a5e6ea77bef308689ec30a28fb3376f18f876dda16c9e2cb91874"
  },
  "mhcu/MHCU-3.webp": {
-  "bytes": 69828,
-  "sha256": "ff5e2094ebd9f40af8ad6ad18f8a470f0b86810d86d4185d79c0c9d45a82d32a"
+  "bytes": 48968,
+  "sha256": "0ca158cb80f7980c17edf0435dc6041ea53909dc41c8f3edf6e0377bbfd077ac"
  },
  "mhcu/MHCU-4.webp": {
-  "bytes": 71892,
-  "sha256": "7a5b1ce0e93c7e15e01325db3715d9ed3795b108a308d540bb5868e72d85e95b"
+  "bytes": 51410,
+  "sha256": "24ff0a74560b41455ba1d7aa90bcc76bba683441557b809d67515669392f673f"
  },
  "mhcu/MHCU.pdf": {
   "bytes": 29477,
   "sha256": "682d6ae19ba1cf42515a5c32d5ebaf9d8f434ff4d3711049ef7c8ef2d9cd4da3"
  },
  "sma/SMA-01-1.webp": {
-  "bytes": 65868,
-  "sha256": "213a1e17619c6eacead55bfd1f22410452d22925ea04e4574c4e902e1f48d129"
+  "bytes": 44388,
+  "sha256": "bd140a45e1d1e3b6142daa3d021c9268595460b4a915f25f35c6cc0324e22f3e"
  },
  "sma/SMA-01-2.webp": {
-  "bytes": 70860,
-  "sha256": "0b5751a16da0f968b0f7abb7712edbef866f84552144b00d96ae7ccf793079ac"
+  "bytes": 48810,
+  "sha256": "e8322a1d181176fcc94212255a5c9f06548314d41178abd85c74c84fb364f139"
  },
  "sma/SMA-01-3.webp": {
-  "bytes": 59556,
-  "sha256": "999e06dfe0b49c438aacf1196da8a94178cf3994ef16efda3ee7af0df8ede394"
+  "bytes": 41566,
+  "sha256": "01cb7c5e670e62be914ff235162c8b338b0c12500e3db00c981f4c4a9b0234b9"
  },
  "sma/SMA-01-4.webp": {
-  "bytes": 70346,
-  "sha256": "d9ded449f22c999918a5eeb50bb3e3e7e6161611c7179dcf10c59e947df7301b"
+  "bytes": 48396,
+  "sha256": "acc52fb9cac53b2a4a294e884e96f6f4c2a6bbbc31eddafbe15d774eb0dbe168"
  },
  "sma/SMA-01-5.webp": {
-  "bytes": 78754,
-  "sha256": "f2942bc3981ec5ac3df533c818576aaa853b5e6079e2f815a12aa968116ac561"
+  "bytes": 53410,
+  "sha256": "368f1a6c158efa92197388f88999886960efb1162a230deaf5afa40f385b930b"
  },
  "sma/SMA-01.pdf": {
   "bytes": 32263,
   "sha256": "b50c6430e80bbabeee1f844a647360954d3f91c6e3eacece810ebb12003cc660"
  },
  "sma/SMA-02-1.webp": {
-  "bytes": 65966,
-  "sha256": "6f271f444d74763d57085be5a1c8aba5b97bc28a49670014498ce6f5d11feacd"
+  "bytes": 44476,
+  "sha256": "816dd6f9f5a1e08662a918a3d6d1c267e37a805b3dc773d5a7ffb29957ea9659"
  },
  "sma/SMA-02-2.webp": {
-  "bytes": 69682,
-  "sha256": "b9cdd3cc0aebad3f9ee011a45df0d8409761d1a24cddf01b51d8a4129e5535b8"
+  "bytes": 48232,
+  "sha256": "1360b5bf61ca77129b88fb4b37f7d87cc6a33b2b21760198aa1fb377cdfcfb0b"
  },
  "sma/SMA-02-3.webp": {
-  "bytes": 58872,
-  "sha256": "750899c78e463832889c40270e3a56702a4a804ba73a7d8fb471c322a40d9ace"
+  "bytes": 40876,
+  "sha256": "ea83eb696ca745b890642823b4f0b93c3d0a6791eb07789cc2d23228dd9c991b"
  },
  "sma/SMA-02-4.webp": {
-  "bytes": 70908,
-  "sha256": "6aa304205e5d70556887fc2888debd98e2d39df8f64ec8bbb18f4155098e2b08"
+  "bytes": 48126,
+  "sha256": "a04d982cf0932bad5876b49409e44ed606b00ad6208889725ebdcd59ace183ff"
  },
  "sma/SMA-02-5.webp": {
-  "bytes": 78728,
-  "sha256": "1e7567b5fe0263550f377bdac3ead2846ccc44aa16a9ad00943b39b6ce1d9396"
+  "bytes": 53386,
+  "sha256": "98b2f7132f9a336aa96a0891443704e12373fd9cb4c1ab937ccd44482c30cbd7"
  },
  "sma/SMA-02.pdf": {
   "bytes": 32208,
   "sha256": "d072085e4153c1f4b8405881cde11e4451a09206bf0e6e6a37e65fea8d77ce2f"
  },
  "sma/SMA-03-1.webp": {
-  "bytes": 65930,
-  "sha256": "b18f0b6ac9dc4e4724dc6e418c809baf1800bcddb88b7a7bf5eb374d6d24a24d"
+  "bytes": 44592,
+  "sha256": "b3e78015873d96edd8dd49f7a1160dafb0c2edd402e8ec448602e7ce731b7fc5"
  },
  "sma/SMA-03-2.webp": {
-  "bytes": 70582,
-  "sha256": "c33da6977816dc84db96405241f0d7b7ae886042cf71982ffe40d788b6baf60a"
+  "bytes": 49006,
+  "sha256": "7efa29e8d753fc8b9d63e42c489674f461db48b05116dd2350fc5407708d00e7"
  },
  "sma/SMA-03-3.webp": {
-  "bytes": 59054,
-  "sha256": "05e50ea2a73529de01f24ff2f74699070423e9d55898f9d00b3f479582316782"
+  "bytes": 41206,
+  "sha256": "60b713db306d86b3dd3582d25e4bd6ebd84dc6b886576230aa0a8da334692fc0"
  },
  "sma/SMA-03-4.webp": {
-  "bytes": 71476,
-  "sha256": "835377dea6ff586048d40784079a7e6a1c4f427fec04c69e7acaeccba7dcbd35"
+  "bytes": 48354,
+  "sha256": "9fb833f98cb6a75adf4d25128ad938a093249672c54b5af1078959bb15727920"
  },
  "sma/SMA-03-5.webp": {
-  "bytes": 78740,
-  "sha256": "9f78784ea0d943d3a23bc4dbe6fea490e363e677ec306b2a43d67e2232469ac0"
+  "bytes": 53392,
+  "sha256": "365d3f227eff03ba363b22adcaa3415e8c01e659d8b5a6352537a0d082331405"
  },
  "sma/SMA-03.pdf": {
   "bytes": 32251,
   "sha256": "2102c176430bd2bce208ecf2fd734eabe7d06f6d6f8c058f9a9ab5aedd0b1ec0"
  },
  "sma/SMA-04-1.webp": {
-  "bytes": 65992,
-  "sha256": "084fb329fe7b9b9a702f620e4b80c40db7816d3dae37b559b95dfa1a4d906376"
+  "bytes": 44476,
+  "sha256": "0224265d016f2f6e59455324045dfed723c3ed72ddcd39b079fcef71881e0dd7"
  },
  "sma/SMA-04-2.webp": {
-  "bytes": 70858,
-  "sha256": "599de7104174c5c1e2b4d608371815506663fee5b5f361c393f145973f64a932"
+  "bytes": 48772,
+  "sha256": "d39b4b33b257e7643e5fa615c06644008890f5a9e2d38438923d8b843bf7da26"
  },
  "sma/SMA-04-3.webp": {
-  "bytes": 59654,
-  "sha256": "a3faf6749a50dbd2007e5ec5fbd4f1721ef071a408276f0e1085916e07f4aa63"
+  "bytes": 41430,
+  "sha256": "c658c7e0f11cead166fb3d57e8e3ff69320fc1222aa9bc87ded8e8886fd542f3"
  },
  "sma/SMA-04-4.webp": {
-  "bytes": 70354,
-  "sha256": "4bcb86cd59bb1070586a2069b0d92a5adca195ac13c31fa33d54002beac2f2e1"
+  "bytes": 48412,
+  "sha256": "8c907dcc48a1fdfc9045409b0b30f7c61ff87c6dd6805bf61893019241f8e44c"
  },
  "sma/SMA-04-5.webp": {
-  "bytes": 78760,
-  "sha256": "76114877a794edeb151ab34a77a9ba1b7837c907920f95541cfbafb2eb3ccdd3"
+  "bytes": 53454,
+  "sha256": "ff268dd9987e1d8434d2d6f7393058f0ba1e7308cbe9ee5dd17a752653076335"
  },
  "sma/SMA-04.pdf": {
   "bytes": 32254,
   "sha256": "18583cca9f527e58abeb2122701f21902a3879bb12369f22e856c2035d4b035d"
  },
  "sma/SMA-05-1.webp": {
-  "bytes": 65986,
-  "sha256": "b317c7d6ca5f3e2a94c8073a53621a6268664caa96d1576d3c3e404e5987dcf7"
+  "bytes": 44510,
+  "sha256": "5a3def23ed7a2602fb21b1440c89494dad4fb5752f0beb8d3f0259d2801b2cce"
  },
  "sma/SMA-05-2.webp": {
-  "bytes": 69808,
-  "sha256": "5380056d395b02fc24691b7a17386868d6fb83b02e73785ab4845e756e022e77"
+  "bytes": 48232,
+  "sha256": "f5ee519318c7979e4094db32a2a60cd6d1ca826ccf152d7461828d2549a049b2"
  },
  "sma/SMA-05-3.webp": {
-  "bytes": 59024,
-  "sha256": "43abcbde97ed59ed06527c10e035192a6258f9a3cc0c038a117894088cd1fc08"
+  "bytes": 40966,
+  "sha256": "eeb87ff0492c9bed8ebed5e8ef35fa325fce7d9034f3b9f37e1c8f7b1bdc0997"
  },
  "sma/SMA-05-4.webp": {
-  "bytes": 70930,
-  "sha256": "0800d3d78ae0ab54d0f7fa6689612606d3f3edbdeeb410468e5402e2785192ee"
+  "bytes": 48124,
+  "sha256": "d73efe3215e41e773944a69adceb8975991c0f9356b8e496ce684950d5460a58"
  },
  "sma/SMA-05-5.webp": {
-  "bytes": 78748,
-  "sha256": "b416ea5af89b71c6391ad8b027afb246babe92b30989a272adb2e5b01e9a2335"
+  "bytes": 53392,
+  "sha256": "3248052163dd23f5a36624d2304a08e58006f26c9525633862c7f32150675ac6"
  },
  "sma/SMA-05.pdf": {
   "bytes": 32189,
   "sha256": "fe60fc98cb059be59c5cc458ead0f9760168f85b3d20deb26f64fdf6b89f4308"
  },
  "sma/SMA-06-1.webp": {
-  "bytes": 65932,
-  "sha256": "f3d4b4db536eb063a28bc0dbefd862d916cbfabdfdc8621db2e9c4a1f7dc9e4f"
+  "bytes": 44642,
+  "sha256": "c1b215569dd43339edbbff4c2ef0bc3a962284096437962e2dc869f04337cdf7"
  },
  "sma/SMA-06-2.webp": {
-  "bytes": 70494,
-  "sha256": "b8f30b5f74cc40645006d2c44c207131ad95eda5512c26f534e43bd66e1a5aa0"
+  "bytes": 48600,
+  "sha256": "52851283cf394be4fc5a4efeba60be8547a3de95f99aaaa5d6aab9a0ae87a0a8"
  },
  "sma/SMA-06-3.webp": {
-  "bytes": 59202,
-  "sha256": "c1672825794057c797f3ebd28c7d1238bd7899cf60a2df4b8ddadfc76b65d87d"
+  "bytes": 41308,
+  "sha256": "ecaac972b3cfd39e05e4423f23cbf949c5513e872d67c8dbe0a87d9bbdea0b48"
  },
  "sma/SMA-06-4.webp": {
-  "bytes": 71476,
-  "sha256": "7050ecfa0393b5eddc2c961f2634eab461760cfb5e602ad96e350b54988b85df"
+  "bytes": 48382,
+  "sha256": "81828ca428bac944835247eef00c1d57fd98bd78a16484684f136e31c2d0567a"
  },
  "sma/SMA-06-5.webp": {
-  "bytes": 78734,
-  "sha256": "c99d1a1682f5847b59172fe3a88ecd128174b15a313837bd4a8197a6d6a7069d"
+  "bytes": 53384,
+  "sha256": "efbcaf36a65e5f90ebd1e5aaff0e5b2177e0868ff84a8e20d65ceb20bc5a834e"
  },
  "sma/SMA-06.pdf": {
   "bytes": 32262,
   "sha256": "4d283a370b72d8f71fd3c35447392e364c6b1200325f99025614fe48e38fbded"
  },
  "sma/SMA-07-1.webp": {
-  "bytes": 65924,
-  "sha256": "3136ad68d055c3c953c4d43ea37cefe89f7d72b8ecce87f16ce2202952512090"
+  "bytes": 44442,
+  "sha256": "7b5b3c0a64dfd7fc081c53ce5f31fec49bbdfca7e4ec145e4f8eb633566a2783"
  },
  "sma/SMA-07-2.webp": {
-  "bytes": 70758,
-  "sha256": "56bd7441eaa331b07fc01b9d663d28fb01225c8e963d90665c8f9e561d0a73f6"
+  "bytes": 48734,
+  "sha256": "0d90faaf9ee447b9c7217f5ca7bb8b43407676d317921743dcaabf889871c4a2"
  },
  "sma/SMA-07-3.webp": {
-  "bytes": 59666,
-  "sha256": "7a76094e2179f95cdd99f62a01567649fa005a9a9beefa4631bd04d94bdbaec6"
+  "bytes": 41370,
+  "sha256": "30edef4fcccfb76dd2660073dc5635eb72fd7dc7c4f8ae37b157bbe62f303d04"
  },
  "sma/SMA-07-4.webp": {
-  "bytes": 70338,
-  "sha256": "5ca87ac0849e924568d36d959a8df7f591c1719a9c8a70bad8b78dc231d06f1b"
+  "bytes": 47698,
+  "sha256": "f919bda493f9744fd87d00db8f085dad72bf8da818394a7de9369448eefe35cd"
  },
  "sma/SMA-07-5.webp": {
-  "bytes": 78762,
-  "sha256": "09f90aa3827a0759b670110461e4bf2dda8357716baa2e5537639914e3aba287"
+  "bytes": 53586,
+  "sha256": "cd76717dcac05f6d083b206700de77f3f2ab65c180bca1c9f01c5b6ca78b4b9d"
  },
  "sma/SMA-07.pdf": {
   "bytes": 32256,
   "sha256": "0ef5a64437f08d730a714d61ccc871428722a35f128f039beef68ab307168a31"
  },
  "sma/SMA-08-1.webp": {
-  "bytes": 65958,
-  "sha256": "f81ebc740ed071bc96085fab2775e26219606f3308ff6cd372e5cd60150ac3e1"
+  "bytes": 44628,
+  "sha256": "66c51119a9ba75ae897fea799f3a67152f229eb1fd6c69fb9f23950cea6420d2"
  },
  "sma/SMA-08-2.webp": {
-  "bytes": 69838,
-  "sha256": "3dac88ff04ed5a8f9762cea0d55183835504c5b867942df6410b7d29fcdbf13d"
+  "bytes": 48214,
+  "sha256": "0cad3f0b5e8882b6e4c9a57259d867b3fd61e3818bc92f6c28320c7ab307b174"
  },
  "sma/SMA-08-3.webp": {
-  "bytes": 58740,
-  "sha256": "cc3b611adba5f19cb672d47b17cff5bb3ea6494c97476dea17077a78db7ed25e"
+  "bytes": 40900,
+  "sha256": "614ca0237c83c62b18022db1c6dce5e18bf08c6a3b35e4d18224ec4dfaacbf5e"
  },
  "sma/SMA-08-4.webp": {
-  "bytes": 70918,
-  "sha256": "87b4f33e41909610e2bea16312bde539930398ee11bf2e0c6d8555fc58c2bbd9"
+  "bytes": 48130,
+  "sha256": "5131e3dce0d318adfecac1cdd30327308aff54b440c208578b5250df56585f95"
  },
  "sma/SMA-08-5.webp": {
-  "bytes": 78738,
-  "sha256": "dd66617261d7fbe5debeb707d5adf6c5d3ee09f5ddebbcb0d7ea2f9805df8e37"
+  "bytes": 53406,
+  "sha256": "d0fba502b05da20cdaa1539a6644b359ec1108ecc94e37c0db13c99be6df69fc"
  },
  "sma/SMA-08.pdf": {
   "bytes": 32201,
   "sha256": "5d86cd060796617d714aa8ad4a824c06ffeae2b7e5120fb5c1ecb4934351ff75"
  },
  "sma/SMA-09-1.webp": {
-  "bytes": 65958,
-  "sha256": "40d22547f0acfb195817c50c8a4983b48c42b30c7a0dae0de687ed3dc753bd73"
+  "bytes": 44624,
+  "sha256": "a347871a5a974484cadee672bdb27315273a17292cb521bbd3603308141d2e08"
  },
  "sma/SMA-09-2.webp": {
-  "bytes": 70606,
-  "sha256": "aaffc86e66b66ef34e26b88b312ce9e1e1726db0b7ce3dba16c46dbf9db9f023"
+  "bytes": 49056,
+  "sha256": "c702e1094ec22fa08e9dcd7c31cc0d1d7e8301a45f59ab564df604e9ec3b3d23"
  },
  "sma/SMA-09-3.webp": {
-  "bytes": 59050,
-  "sha256": "cbc5a931940200e24130f034c073fecbafc33bae09f183ba87fbfb1d95ab96e1"
+  "bytes": 41020,
+  "sha256": "c50509211d3a10446f7e817bdfc53108e86f9b86bbded944f430c40d1e8a5303"
  },
  "sma/SMA-09-4.webp": {
-  "bytes": 71482,
-  "sha256": "2026843ea6b15f6463b8573fe3519a67d4d8d570e5ad3fbeac1b8111c556c57b"
+  "bytes": 48376,
+  "sha256": "2dfa375bec57cb650815924398c1ced79a70603af42f94b4b591ad2229df2ff5"
  },
  "sma/SMA-09-5.webp": {
-  "bytes": 78736,
-  "sha256": "2571036608be39536de3075938dc2f6cfbe2f9d31ab314f071c65fcbd65d1221"
+  "bytes": 53378,
+  "sha256": "e2f2e847517163e35fb1cc53dcba356c048ecc58c265324545e8bd79285fc132"
  },
  "sma/SMA-09.pdf": {
   "bytes": 32266,
   "sha256": "df7e0fd4746c3c83b597880c5a6f1a8fdf4d089f94976a3bb8528bb67937b417"
  },
  "sma/SMA-10-1.webp": {
-  "bytes": 65850,
-  "sha256": "7b55f20f11c0536bf91301b9c8e7d233c6e5c5941a4c2b911758b29ba26c00de"
+  "bytes": 44356,
+  "sha256": "3830e2859e88606005fa337a7f8b6744cc01fa1a0b9c8ff39495143402a0ef1a"
  },
  "sma/SMA-10-2.webp": {
-  "bytes": 70692,
-  "sha256": "553a449fcf7fe4a30ea56e62d99f31ec69c8fa948fb57c7fe21321e0ff280bf8"
+  "bytes": 48678,
+  "sha256": "8fa029b9bb37e5d3114d390bf2bd21a12333ae44c5915ce59013caf8e8df8770"
  },
  "sma/SMA-10-3.webp": {
-  "bytes": 59726,
-  "sha256": "d400bfcea5c0592c8ec3cba370d045e3ddb79bad860e6628d6e1bc06266bc790"
+  "bytes": 41544,
+  "sha256": "6df778361d34cf68f7e6705afec4e99bcd966e1de8a1c0a6ba2761225d0899e7"
  },
  "sma/SMA-10-4.webp": {
-  "bytes": 70332,
-  "sha256": "b909db37ffa9c7606d9571f69550526e69da8202d71eb007660656551db7b342"
+  "bytes": 48398,
+  "sha256": "47472310ef0f8b7b07ac1e8e12615098e705d2afad85ff0bb3f5d57e48f2e5f4"
  },
  "sma/SMA-10-5.webp": {
-  "bytes": 78730,
-  "sha256": "5b9df71bddc816e2f0bc112c350f8c69c233f3f1c0ec7df06a7d877179ede91b"
+  "bytes": 53416,
+  "sha256": "aeb9e66ce9506d922a1791f7651d2ddd358cd668e82defaeffd260317b0475ff"
  },
  "sma/SMA-10.pdf": {
   "bytes": 32249,
   "sha256": "d35b04808082992e2c7e45c42e10d3d8ecf86781099bb62ff0a746baf2ed2ec7"
  },
  "sma/SMA-11-1.webp": {
-  "bytes": 65730,
-  "sha256": "b16ca8fbaf8eced8ee2eac74ce056bedd905f2537886b90f2e6ef665a8540cfe"
+  "bytes": 44272,
+  "sha256": "df66ac77dea22aeed7c3173130010ab55f26d3c26596d45db840163d6feb8448"
  },
  "sma/SMA-11-2.webp": {
-  "bytes": 69574,
-  "sha256": "7bc38eb5233a0d644472c9d6f07905dd1bbc34f2bce117c83bb10674500e9d34"
+  "bytes": 48074,
+  "sha256": "4d760a8f84f91b5df4d753df5cd5856e6010c239e83d8f9d4880c3399d4478a5"
  },
  "sma/SMA-11-3.webp": {
-  "bytes": 58694,
-  "sha256": "0b5f4ab866724dfbac1d512f0d768f93203faa12a11412cfa733fcd003ae8c8e"
+  "bytes": 40880,
+  "sha256": "5679881fd3633b0ac7de9bed82ad7287b9ffe09776e00f812f0054ee0ba197bd"
  },
  "sma/SMA-11-4.webp": {
-  "bytes": 70872,
-  "sha256": "7b1a7e3f9a6c3e92d9470f57ddbaf97529f2db5cc2a5ce80895c48153bb0eee1"
+  "bytes": 48104,
+  "sha256": "51520e7bcbbe4c02c04a34177473efaeac5fde2ae353657cd24e2e69b7e1944d"
  },
  "sma/SMA-11-5.webp": {
-  "bytes": 78690,
-  "sha256": "c70aee669110683bfac7231ce5bd30be4b1862dfd8ec5392fe49b5184210b81a"
+  "bytes": 53386,
+  "sha256": "59728d9bbc8fee3d5d58a56dcb16dbfb82824f5fc626b51eeaa348fd1d5ad6c2"
  },
  "sma/SMA-11.pdf": {
   "bytes": 32192,
   "sha256": "697c1da9ee5e044146cfcf0e53abe1179be11d927fccdf6c03b1da6a2913cf5d"
  },
  "sma/SMA-12-1.webp": {
-  "bytes": 65864,
-  "sha256": "62d490451769c39b98004ec242f6a9fc8bd3e0a5980f90e12dc45b348d1d4161"
+  "bytes": 44378,
+  "sha256": "9529d8408c62b2b5fed2f4f0d7d3c76623ef99c76e8890e46d6a90356496f717"
  },
  "sma/SMA-12-2.webp": {
-  "bytes": 70488,
-  "sha256": "4bd60d78be311d17e12f79688620cb362247e7f216c575ffca71d77bfaefeaf9"
+  "bytes": 48694,
+  "sha256": "0c751e992aaef160d65203ab30c49fa7d87f00bbfb1a46044df0208570d408b6"
  },
  "sma/SMA-12-3.webp": {
-  "bytes": 59084,
-  "sha256": "d78c30c33efff8c5a816fbb8fae575178a02439d8d65b901e9d134916975ae6e"
+  "bytes": 41160,
+  "sha256": "b4706c754edc053a00c61339ef49618c8e683d8b800ff6d51b59a1e43f2a2ece"
  },
  "sma/SMA-12-4.webp": {
-  "bytes": 71470,
-  "sha256": "8c541b68d10d822983f3476efab241c9d60e3ea7df868dee37ad3c8ba3c3059f"
+  "bytes": 49180,
+  "sha256": "907aa3d18b40ba7c5150d00b4085786b058d2b9184bb5c570f67b5d09e8e64ed"
  },
  "sma/SMA-12-5.webp": {
-  "bytes": 78700,
-  "sha256": "24de484d3ab158c4cf7317c0836e90321fc5c8cfe78212e21a0cd1674d072535"
+  "bytes": 53380,
+  "sha256": "6749435eae822e951c00a3f881771f5bb4edcc74a7eded25980e57a358c2de0b"
  },
  "sma/SMA-12.pdf": {
   "bytes": 32240,
   "sha256": "94f1c77abb6584281db9f6716a6a6f7192a64a71137d1c8a78d4edd476f8434c"
  },
  "sma/SMA-13-1.webp": {
-  "bytes": 65882,
-  "sha256": "ac8abfdaf7bc1ddeae676d9cda9cac3b164149f1a3e8831f40c5b80d6a14ee14"
+  "bytes": 44428,
+  "sha256": "cfec2b8f14e4ec67ec5a491a478aa9ec23244bcf03a981cd4601129f04b836d7"
  },
  "sma/SMA-13-2.webp": {
-  "bytes": 70826,
-  "sha256": "37acbb60a98a16ff6cdd651d2b81e332f5709fdae828bcf48941c82f0570640e"
+  "bytes": 49206,
+  "sha256": "07f64c55234a02e264dce34e32985dec1b7e6b6a204eec7ac0796196f943fe0c"
  },
  "sma/SMA-13-3.webp": {
-  "bytes": 59594,
-  "sha256": "f2e1b6f4d388a088e73c53bc3f02dc52a56ef86821934a2cbecee9481dddb13b"
+  "bytes": 41426,
+  "sha256": "28be2c13a79ccd9be0d5f900e9179bda7a51abb72999c77d3f2735833f263135"
  },
  "sma/SMA-13-4.webp": {
-  "bytes": 70300,
-  "sha256": "c458c39a2b83aafe4978768d26f56a473866b51dfe34a57203748c5863e7a48e"
+  "bytes": 48436,
+  "sha256": "d5ba13d88bde577105d5b239d2f775c093740edd353c5fea710025a17cb5d1da"
  },
  "sma/SMA-13-5.webp": {
-  "bytes": 78722,
-  "sha256": "c50b2044b9a2a3ddfcef006f029acfa2617a34e125be6fd7b765a5d35f96d204"
+  "bytes": 53370,
+  "sha256": "78f65ff1c7123346a9eaf2dccd5884dd429d64cf39d13b83d4dab7118bafe67f"
  },
  "sma/SMA-13.pdf": {
   "bytes": 32271,
   "sha256": "64f1497eb973ec8eea002fe971e082675258e3009cc7941f46097b098965a872"
  },
  "sma/SMA-14-1.webp": {
-  "bytes": 65838,
-  "sha256": "8b1441a2c23ead61feaf1eede5e64a8f7f6854fd0136b58a086774cb3ac719d4"
+  "bytes": 44380,
+  "sha256": "7f8b99cd868ed2309a562f4b8648e85a0f251f847673b238a8cc2e5f0c4f9065"
  },
  "sma/SMA-14-2.webp": {
-  "bytes": 69720,
-  "sha256": "d1ca4bbb90a0eb1758c39eb9feb9b8b0593a38c3a688074015ad07006fb61239"
+  "bytes": 48122,
+  "sha256": "496e76e792e99d2d1bcc4b4aa6ff23b59e0f3d67d03ea3727687e5f3b17113d0"
  },
  "sma/SMA-14-3.webp": {
-  "bytes": 58838,
-  "sha256": "b5a38480f09a2793e30d8c39be45f47e5fb2f24fd9e79a98cc9aafe7d2bdf7a3"
+  "bytes": 40898,
+  "sha256": "257a58d33778cb718bde275cc3930d922df10dd52b300f3e0bf17232adfa14f4"
  },
  "sma/SMA-14-4.webp": {
-  "bytes": 70900,
-  "sha256": "c70244c695890b7e8025895eca1a38fb3b9658b54f731df45bd59b9837f6dd0a"
+  "bytes": 48136,
+  "sha256": "9283fcbc2f788ef2b5f6ff559493de0243f4ccb6d1fd90343b2018720a2c944b"
  },
  "sma/SMA-14-5.webp": {
-  "bytes": 78718,
-  "sha256": "c52df948b686fef53bfeddec0a34477f64a0a54806efa86472f0abccbf49410c"
+  "bytes": 53420,
+  "sha256": "483c90dbfe1b3badff6812c6471a1316ab1dca46982c677ba69bb9ecf6333c3a"
  },
  "sma/SMA-14.pdf": {
   "bytes": 32204,
   "sha256": "6b9775f94c5c7e8cce34469baf0f2533f9ff99616a64856d6e05d445c412fbe6"
  },
  "sma/SMA-15-1.webp": {
-  "bytes": 65854,
-  "sha256": "b716a1f6da59b2a527c910c8d513e6ac0bf50af3403a9aa4fec88454a5578064"
+  "bytes": 44358,
+  "sha256": "90a2778fcf1e5e0629848ffc09dec0bb740a8167534b435a847f784e8fe8c9c2"
  },
  "sma/SMA-15-2.webp": {
-  "bytes": 70650,
-  "sha256": "5a2aeaf0ede89a12102a1c37b50b3b7252e3f5d2142c1442bd1a7abbf8e8691c"
+  "bytes": 49044,
+  "sha256": "7e8dd09b68a13081c5adb5cbad61feaab7d2a79ea09d9ab444a5bbfbca917fa0"
  },
  "sma/SMA-15-3.webp": {
-  "bytes": 59100,
-  "sha256": "211129b729c5adcd8a1bfbfe22e2b4da3a5823b86a58a67916ef153c483cdd95"
+  "bytes": 41270,
+  "sha256": "606c9a9cb3d23fa276450134d8d15f73fa1ccf29aa8285de5e939b0bd5878ef2"
  },
  "sma/SMA-15-4.webp": {
-  "bytes": 71458,
-  "sha256": "0bd0d07b666517ab2d7dab86b71c3c5a1a0c57d9a6abf60421af0b3d7e03a251"
+  "bytes": 49164,
+  "sha256": "c0c584101fbd848183a3a1dfbb8211924fcf8b674f084f64ef449dd488ed4c08"
  },
  "sma/SMA-15-5.webp": {
-  "bytes": 78708,
-  "sha256": "bb893e9200be6017086113f5196d51bf80a86f5015f495ea8141270639ceca1e"
+  "bytes": 53374,
+  "sha256": "dc135c79a75d240057fe137decc911430bb17f47d388e05292edf9695cc635d6"
  },
  "sma/SMA-15.pdf": {
   "bytes": 32259,
   "sha256": "4a03fad1c9d57128c08f09c6fd1cbad165f66cc9c18b80fdc6ff52a796d8d9b3"
  },
  "sma/SMA-16-1.webp": {
-  "bytes": 65898,
-  "sha256": "d0d41aec4710ac3bccff470a4c810afe9da9b86fc63fd24589fe71dc4d80f8e7"
+  "bytes": 44362,
+  "sha256": "9bcfec1fb4c8fde2db9c299160f45baaa204c26bdf2f07b175f13549ca387241"
  },
  "sma/SMA-16-2.webp": {
-  "bytes": 70698,
-  "sha256": "656a2ee11f78186be572dad5f0edb65333e7ffcbb2f0a15846a8c496dce86c37"
+  "bytes": 48678,
+  "sha256": "cf8928472c496c2f8f0dc4c6c775efd41905b6b363d45f7fc2b8d934978e7f91"
  },
  "sma/SMA-16-3.webp": {
-  "bytes": 59630,
-  "sha256": "42bc2982689a0d8ab04d71770353ce6714ae73cd53d2a3a696716ef996929c60"
+  "bytes": 41490,
+  "sha256": "d6d09a4c527ee3aa9bc00473ec2cedf652d396ec7873c2ce6020e5e5cfa9fe08"
  },
  "sma/SMA-16-4.webp": {
-  "bytes": 70308,
-  "sha256": "9adab2206a77b47a738796d7b7d04fe44d598b2d300de070b1f231014ebc74a7"
+  "bytes": 48456,
+  "sha256": "e934a2ab5ccf3b53c5347d5f932e21e140f610f2c8939d5a3a812ba3e2c2706c"
  },
  "sma/SMA-16-5.webp": {
-  "bytes": 78728,
-  "sha256": "a545f2922e20a76418d033d3d1d2c25b724e00f6e5e166acfe33d106be0cfa76"
+  "bytes": 53388,
+  "sha256": "2fd6529b4c30db9edfb39f2332ef524255ae8dc127f4492056d94512c090fcd0"
  },
  "sma/SMA-16.pdf": {
   "bytes": 32272,
   "sha256": "8ddcdc571baebdc0a5fe34a51569cf24cc895d18cbcc89020a53cca81a062e4d"
  },
  "sma/SMA-17-1.webp": {
-  "bytes": 65784,
-  "sha256": "0777930f31e16fba9a0a4f46d09b0a66c50cfe0608087700bd4a06020281a217"
+  "bytes": 44328,
+  "sha256": "d7ef215089a02d05b807c6ec32c550d2949af72e19369f5b9bfa4443b7795bf0"
  },
  "sma/SMA-17-2.webp": {
-  "bytes": 69476,
-  "sha256": "f7eb0edad98a1d69dfa4a0d738c22d31e594ca75126265dc053532f0761ad8c8"
+  "bytes": 47722,
+  "sha256": "03f25cbd9e3703d58a5362c73279cb99d150f8640ec76a308b8b9556a274de91"
  },
  "sma/SMA-17-3.webp": {
-  "bytes": 58910,
-  "sha256": "f689c99c15d40c96462f3890888e78c9dca2fa0f643ae5bf3f4141e07b7f303c"
+  "bytes": 40902,
+  "sha256": "05d570285640ea438386f913f3b3b602898278c6060366a38c1612a1f0180769"
  },
  "sma/SMA-17-4.webp": {
-  "bytes": 70898,
-  "sha256": "8248c2959be0677db328bc2771d64aaca0a702d4400f27e3fbde3664da3db90d"
+  "bytes": 48110,
+  "sha256": "016f87d4b37661571ae18eeeaa9c9b67bf09a91b986e68907cb210927769b1c9"
  },
  "sma/SMA-17-5.webp": {
-  "bytes": 78714,
-  "sha256": "4bc642d4775f8b3b00d38f57bfc486b6cdcf928bcf18a19ea8d2da8fc455b4be"
+  "bytes": 53374,
+  "sha256": "75c3d71945b2bb9a211899e5a462c59f1e345bba9351c201721f94da44c3bd40"
  },
  "sma/SMA-17.pdf": {
   "bytes": 32192,
   "sha256": "eeab929deca89baea7ce94bc4eed86f42334a3b27d2daab2f10f1c0187f9f6e2"
  },
  "sma/SMA-18-1.webp": {
-  "bytes": 65872,
-  "sha256": "a97aa0d38d2d8da4219b617c934654134accdc8148ed52a9fe45f1276db0b354"
+  "bytes": 44384,
+  "sha256": "3a89fc119615bfff0b76e23dbdcaaf4bfb6ac4e99cd987c9190d78ab76c8c8b0"
  },
  "sma/SMA-18-2.webp": {
-  "bytes": 70572,
-  "sha256": "01bdef9c60a4d5819cb9c60af1a46962950a2066aefb6747eebc616f12cfeb68"
+  "bytes": 48538,
+  "sha256": "9db2698bc8b7fa72ebddbe1c60b9d516aeca133f3a77e76a97351356d30d2986"
  },
  "sma/SMA-18-3.webp": {
-  "bytes": 58950,
-  "sha256": "fed767dcf5839e2fd73aafebecd0a2ad2930a0591ab1b2ef7b6bf2822f5cd235"
+  "bytes": 41128,
+  "sha256": "482adfccb1b6a035b6509c1e9893bbf4f363020b43c3e03dc7edb7ecb8881fd9"
  },
  "sma/SMA-18-4.webp": {
-  "bytes": 71486,
-  "sha256": "3951f8a5de7c2d67d3cbf79c1187fa02649906bb42216256260263e86fa28900"
+  "bytes": 49230,
+  "sha256": "91cd4eac3cab983f7f4aa3e2a9a7a2c56fb734002259b17792db4f06baf8f799"
  },
  "sma/SMA-18-5.webp": {
-  "bytes": 78740,
-  "sha256": "d1c865227dd5a9b3ca736c224621cee077390d6c67bd295b1fe65c789191a6c2"
+  "bytes": 53386,
+  "sha256": "e76a17e010e27c0dc35ce7c0ae1e336d63efa88bdb4aaf1e688158f0a650ef4b"
  },
  "sma/SMA-18.pdf": {
   "bytes": 32259,
   "sha256": "6314d3e107898f546eb30deae77be50ff2731a7061a7c321c85e2aef9273da22"
  },
  "sma/SMA-19-1.webp": {
-  "bytes": 65874,
-  "sha256": "173714533cf98c4835fce8be5fabd24c58b35535d074e49d64692777a3d620d8"
+  "bytes": 44384,
+  "sha256": "88617eabfc15377fc77c0cd124a82c729d693a648f9544ad6fd7b73aacb334fb"
  },
  "sma/SMA-19-2.webp": {
-  "bytes": 70644,
-  "sha256": "ffce12ba99b45ced0343b3c3e99a1af4c57d66d5ba251e601ee6255a7fbf24f5"
+  "bytes": 48686,
+  "sha256": "2c6dbcf309dd604d526f84ec5c24a0512139b3455c47cefc845543082297770c"
  },
  "sma/SMA-19-3.webp": {
-  "bytes": 59688,
-  "sha256": "b26dd8f07b2d02937ca7412d509ecf9e3120337c1fd3203b51c5ea4a3b71ccf7"
+  "bytes": 41426,
+  "sha256": "be5fe9ccb0c2ddaaef7989da3fdc98f71e186bbd3bfc0b67ecf12d2dc366e940"
  },
  "sma/SMA-19-4.webp": {
-  "bytes": 70324,
-  "sha256": "01b0124940dd6f7c283f9f73eafdd2bd5c8798e33b15071c0c4e638f8a72a4a7"
+  "bytes": 48376,
+  "sha256": "1e9abd69c49a64e2e8911030672187a1bca70b994fb14f025f936d2c66a87780"
  },
  "sma/SMA-19-5.webp": {
-  "bytes": 78730,
-  "sha256": "4c909cdabf3ad6a7484f5b4a4ed8660f235cbb51bde4f7eded79699606b94177"
+  "bytes": 53386,
+  "sha256": "9fc6e1ecbde1f12628ab5e49b568584408c86ee06caae22d7342c55c04de6033"
  },
  "sma/SMA-19.pdf": {
   "bytes": 32259,
   "sha256": "d6a4c84172b0032e59b837aa56b502c3b7b6af5710f68fa270c9c130b90e4446"
  },
  "sma/SMA-20-1.webp": {
-  "bytes": 65988,
-  "sha256": "0fe7b22e30c05a985adbbf0afcec4b523c5e5789f303c73d51eb1d7084a2e47f"
+  "bytes": 44492,
+  "sha256": "cea21d9ae2795b9de0c183cc032fb441a2dae93d8d0401c0aea468b2e0fe0f1b"
  },
  "sma/SMA-20-2.webp": {
-  "bytes": 69800,
-  "sha256": "a7642d5f31080311914da45965fc12f22ade69d526133d75290e48759efd2387"
+  "bytes": 48158,
+  "sha256": "8192999c0317f81f7b682985dee95913299026f0ce973b2f55a0e25a3b1fddbe"
  },
  "sma/SMA-20-3.webp": {
-  "bytes": 58998,
-  "sha256": "2ee9767a3de998addeba312fec2df54485d0881195513e52ee0fb31e61cfcf65"
+  "bytes": 40956,
+  "sha256": "37429134995afb7be51eac5cda465a64776476d3b1b4c9d3d6460d8fc6a9aea8"
  },
  "sma/SMA-20-4.webp": {
-  "bytes": 70938,
-  "sha256": "9f179935c99d6ad62e32cee766cf233d42de17da6810cd6702eee4fbcb72bc3e"
+  "bytes": 48124,
+  "sha256": "380cc2e8d107c2c796b2f331bff63440bc3cb2ca310e234d3fd0f026cf5e315d"
  },
  "sma/SMA-20-5.webp": {
-  "bytes": 78760,
-  "sha256": "581884c92436de9b28a794a1d130d48bbcaf6ba66ba59643e62c5c7009b3c9b0"
+  "bytes": 53388,
+  "sha256": "6196b5901d36269c2c0720de4f9a21ccccb56d3e5333157888569ea8acc645db"
  },
  "sma/SMA-20.pdf": {
   "bytes": 32206,
   "sha256": "2f0f537eeb57561a1c42c3f7c13bad37ebd0d3f3751be1282f8754288f17f3cf"
  },
  "sma/SMA-21-1.webp": {
-  "bytes": 65870,
-  "sha256": "e58ca5e9a00c0115bfea88b5242c22c47c4dc8d6484d5cbbf16cf7d213c75223"
+  "bytes": 44380,
+  "sha256": "3b34308dbe410055a9fc2e23bf578128cf3cacb3f8e5d683a271f7c82ea8684b"
  },
  "sma/SMA-21-2.webp": {
-  "bytes": 70292,
-  "sha256": "1cfbe392070bb208446ea16b0198c44f71cc78589eb0d8fea2ad2c8f3420fa04"
+  "bytes": 48442,
+  "sha256": "ef692d0814a957504f69c3fb90b8d1ed25f1e6180a67f98b9bfc91fa3e300f56"
  },
  "sma/SMA-21-3.webp": {
-  "bytes": 58900,
-  "sha256": "0a9c671504c5d5b0a836c08b05ab7c7f3bcdb94bfa0ea804d55575572c1d04eb"
+  "bytes": 41116,
+  "sha256": "f86cfe814d18ae3fad952818255177cfd1a280c426ab160193f714cec3e62a99"
  },
  "sma/SMA-21-4.webp": {
-  "bytes": 71468,
-  "sha256": "be8f4469d62703b855c79a645adafbc020ead9c7857672b867dc1c42ac1f72d3"
+  "bytes": 49166,
+  "sha256": "33c1ee7b2cad8b78f9caedef9156d2813ed274eb909d6028002eaa7e84111e12"
  },
  "sma/SMA-21-5.webp": {
-  "bytes": 78702,
-  "sha256": "63b081745259137987b5a43a7aa6cbfd25aaf4c0935117fe515463272bdb5ca5"
+  "bytes": 53374,
+  "sha256": "c777f0807c6600e4d8e911a314136c6b1b12b37188fa931297ff6c37f84dbc9d"
  },
  "sma/SMA-21.pdf": {
   "bytes": 32261,
   "sha256": "5cabd218f8a613efe3068233b183651c78e06a7a552efb9c0ed12313895bfdb3"
  },
  "sma/SMA-22-1.webp": {
-  "bytes": 65960,
-  "sha256": "39c16358c384d4c3b03a853f381c30e2292171453e150c80ba2f4f6513e15a2c"
+  "bytes": 44446,
+  "sha256": "6e9930cab1c148251af5f22285a689178509b421fcfd733e87c0de3c78cde984"
  },
  "sma/SMA-22-2.webp": {
-  "bytes": 70836,
-  "sha256": "0e9a514ab58fac17be721a62341e1ba6076c9c90ba45d6e11099662255a4ff30"
+  "bytes": 48874,
+  "sha256": "8436e7b331a171f1e3a594d1b5779494c5945b6337646b2ff6720b19a11119bf"
  },
  "sma/SMA-22-3.webp": {
-  "bytes": 59648,
-  "sha256": "c0d249721703182efa750178a289d783df38714ae92afbd0131789aef3c88605"
+  "bytes": 41614,
+  "sha256": "477637736c231c58a792146609e1a15a2931f75b322980b080a343b778d62b28"
  },
  "sma/SMA-22-4.webp": {
-  "bytes": 70344,
-  "sha256": "d96260fb104288bff8cbbfd0ba5c1241ceff6da2bd125b92ae1d6283261d9b1d"
+  "bytes": 47698,
+  "sha256": "525d7467e3b41ed96910d7d39e61f72b34b2ead8dfe243f4968a72266be28d05"
  },
  "sma/SMA-22-5.webp": {
-  "bytes": 78750,
-  "sha256": "d5662cf80a70f7a8b26ddca5f66c430df74b4ac0894327659ad5735aa3ded2c6"
+  "bytes": 53608,
+  "sha256": "20033a79f8cb9c234f3ac338a8e68764215128a3bcdd20c984087dcc8f66c490"
  },
  "sma/SMA-22.pdf": {
   "bytes": 32260,
   "sha256": "7720a247f9f317d7744012510e0ce27790849476fcee26b23b87dd4e1a4d368e"
  },
  "sma/SMA-23-1.webp": {
-  "bytes": 65998,
-  "sha256": "d6f7c9a8a7e0e8d80a3f2162154fab77a88dcd47a1d9064647e8fbee7100a010"
+  "bytes": 44468,
+  "sha256": "3c00e7cd3c5cff4ba1441a51e08ca801333be16badeccc9a8e2877a71a7cb97f"
  },
  "sma/SMA-23-2.webp": {
-  "bytes": 69832,
-  "sha256": "d32aac4ead2ebe52b40e92a9d98676c321ae6ef920a31858ffeb8289de04a319"
+  "bytes": 48172,
+  "sha256": "534a62cacaa8c35787dd5090ad5b491ecad3a63088fcf6ef18f4f5c6b590c710"
  },
  "sma/SMA-23-3.webp": {
-  "bytes": 58974,
-  "sha256": "2c6cfca73d3096131bf64e144cac9cde1af5b247dc4e489c4e1bb9f348a0f313"
+  "bytes": 41054,
+  "sha256": "71af19fc9740fc622d818dea93bedc542d8e5817b77dd5d9c7cf04c0efa7c51f"
  },
  "sma/SMA-23-4.webp": {
-  "bytes": 70940,
-  "sha256": "f553c67a407b1cb52b8ac7ff47eb13ba3536c89873d4e1134624589481271e92"
+  "bytes": 48144,
+  "sha256": "669d8e00f6f3015a5774978ab53cfa79f41b9919bb78cea793ecc93c3b0501dc"
  },
  "sma/SMA-23-5.webp": {
-  "bytes": 78764,
-  "sha256": "5537d154b143027115e37d16caacf13c52c2edc1bb4f85fed9beba11cf7d404d"
+  "bytes": 53410,
+  "sha256": "49c85d7441dfe23fa399ec51cf13f5658e5912dafb8a62a6533f5c110969a996"
  },
  "sma/SMA-23.pdf": {
   "bytes": 32196,
   "sha256": "8026df13e964c1c95116af612ba81a4cad693935d4d67e7a5bc87ceeaccbb2df"
  },
  "sma/SMA-24-1.webp": {
-  "bytes": 65966,
-  "sha256": "0bcc05557cd7d6dd917e329b09d75a3583e1318d0dacd8b12fb25489624c190b"
+  "bytes": 44446,
+  "sha256": "5ad3a39f7154416e6aa04f76765397ce01c8d7f329f19a819acf298fbae93d5e"
  },
  "sma/SMA-24-2.webp": {
-  "bytes": 70440,
-  "sha256": "f50eaaf8beb784c04379ed7a72afe9cfe6d6ec17da3eb3e99951b667b82d5ca5"
+  "bytes": 48532,
+  "sha256": "d14c7a860bb511040161cde84801c6d85c22808735fe8c17ffe68cc2f3422f3d"
  },
  "sma/SMA-24-3.webp": {
-  "bytes": 59008,
-  "sha256": "94d202c79552c81aa6df3e99b48afa5ab5132a3ae29fb5e9d3272e4885646f99"
+  "bytes": 41054,
+  "sha256": "7ab061b90fe8fa14c5decadd517b61eb301be8b95d47d9d1677470bb0f63bc8d"
  },
  "sma/SMA-24-4.webp": {
-  "bytes": 71492,
-  "sha256": "e0219b8f9278fac5edbe109d71314df7e178a5a8cd2d29b938e0f374ef219862"
+  "bytes": 48350,
+  "sha256": "ba34baad5a6f08dbc53a5b437a498a68d648e2355762a7d1cfe0d7bbc5a07d5a"
  },
  "sma/SMA-24-5.webp": {
-  "bytes": 78744,
-  "sha256": "98c1a5d41b0f791d5ab4a161e53141cc011e404ded096766508417e089e6878f"
+  "bytes": 53420,
+  "sha256": "3e504ffcf635d22dbccd36864755e33413ec5e42e270b1d0513849cf75bc1dca"
  },
  "sma/SMA-24.pdf": {
   "bytes": 32264,
   "sha256": "b59961856a365d1c240797de58e2d5594c0c620ff9b9e082cad8ee899299502a"
  },
  "cover/SMA-01.webp": {
-  "bytes": 65868,
-  "sha256": "213a1e17619c6eacead55bfd1f22410452d22925ea04e4574c4e902e1f48d129"
+  "bytes": 44388,
+  "sha256": "bd140a45e1d1e3b6142daa3d021c9268595460b4a915f25f35c6cc0324e22f3e"
  },
  "cover/MHCU.webp": {
-  "bytes": 54594,
-  "sha256": "52d462a6c824e9280ea451c0b3818fccac395544da993034ad1b43fb49f88361"
+  "bytes": 37180,
+  "sha256": "76835ab39eed56461b206f59d91956a72e25f3dd9c7fb13a13583eee08e7dcce"
  }
 }
