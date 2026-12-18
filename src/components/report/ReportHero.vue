@@ -6,10 +6,10 @@ import { studentsTested, totalResults, groupTotal, crossLevelStudents } from '..
 
 <template>
 <article>
-<div class="lead"><small><span></span> EDISI 2025–2026　 ·　 12 DESEMBER 2026</small>
-<h1>Potret Potensi<br>Generasi<br><i>Muhammadiyah</i></h1>
-<div class="numbers"><div><b>{{ angkaId(studentsTested) }}</b>Jumlah siswa</div><div><b>{{ angkaId(totalResults) }}</b>Hasil asesmen</div></div></div>
+<div class="lead"><small class="st" style="--i:1"><span></span> EDISI 2025–2026　 ·　 12 DESEMBER 2026</small>
+<h1 class="st" style="--i:2">Potret Potensi<br>Generasi<br><i>Muhammadiyah</i></h1>
+<div class="numbers st" style="--i:3"><div><b>{{ angkaId(studentsTested) }}</b>Jumlah siswa</div><div><b>{{ angkaId(totalResults) }}</b>Hasil asesmen</div></div></div>
 <HeroRing />
 </article>
-<div class="context"><b>Panduan untuk sekolah<br>Muhammadiyah se-Indonesia</b><p>Enam sekolah ini menjadi contoh untuk menyusun program sekolah. Hasilnya tidak mewakili seluruh Indonesia. SD Muhammadiyah Plus Salatiga menyumbang <strong>{{ angkaId(groupTotal(0)) }} dari {{ angkaId(totalResults) }} hasil</strong> sehingga sangat memengaruhi distribusi keseluruhan. Sebanyak {{ crossLevelStudents }} siswa mengikuti tes di dua jenjang, yaitu kelas 6 SD dan kelas 7 SMP.</p></div>
+<div class="context st" style="--i:5"><b>Panduan untuk sekolah<br>Muhammadiyah se-Indonesia</b><p>Enam sekolah ini menjadi contoh untuk menyusun program sekolah. Hasilnya tidak mewakili seluruh Indonesia. SD Muhammadiyah Plus Salatiga menyumbang <strong>{{ angkaId(groupTotal(0)) }} dari {{ angkaId(totalResults) }} hasil</strong> sehingga sangat memengaruhi distribusi keseluruhan. Sebanyak {{ crossLevelStudents }} siswa mengikuti tes di dua jenjang, yaitu kelas 6 SD dan kelas 7 SMP.</p></div>
 </template>

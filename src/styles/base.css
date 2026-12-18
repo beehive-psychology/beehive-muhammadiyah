@@ -1,2 +1,10 @@
 /* Pembungkus mount tidak boleh memengaruhi tata letak: DOM efektif sama dengan situs lama. */
 #app { display: contents; }
+
+/* Space Grotesk dipakai di laporan dan demo; di-host sendiri agar jalan offline dan lewat ngrok. */
+@font-face { font-family: 'Space Grotesk'; font-weight: 400; font-display: swap; src: url('../assets/fonts/SpaceGrotesk-400.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 500; font-display: swap; src: url('../assets/fonts/SpaceGrotesk-500.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 600; font-display: swap; src: url('../assets/fonts/SpaceGrotesk-600.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 700; font-display: swap; src: url('../assets/fonts/SpaceGrotesk-700.ttf') format('truetype'); }
+
+:root { --font: 'Space Grotesk', 'Segoe UI', Arial, sans-serif; }
