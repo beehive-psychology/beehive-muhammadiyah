@@ -15,3 +15,5 @@ Format: ID, tanggal, keputusan, alasan, status. Keputusan baru ditambah di bawah
 | D-009 | 2026-12-18 | `.claude/` diabaikan git sementara | Alat lokal; pengguna belum memutuskan | **Terbuka** (PRD bagian 11 no. 3) |
 | D-010 | 2026-12-18 | Tidak ada penunjuk `AGENTS.md`/`CLAUDE.md` di akar repo dulu; dokumen ada di `docs/AGENTS.md` sesuai permintaan | Menunggu keputusan pengguna | **Terbuka** (PRD bagian 11 no. 2) |
 | D-011 | 2026-12-18 | `favicon.ico` yang tidak ada di situs lama **tidak** diperbaiki selama migrasi | Menjaga paritas; ditinjau di tahap meta/SEO | Ditunda |
+| D-012 | 2026-12-18 | `base: './'` di Vite (path relatif) | Hasil build berjalan di akar domain maupun subfolder tanpa mengubah konfigurasi; mengurangi pekerjaan admin | Diterapkan |
+| D-013 | 2026-12-18 | Situs lama dihapus dari akar; sumber lama hanya di tag `v1-legacy` dan `legacy/` (tidak dikomit) | Akar repo hanya berisi aplikasi baru; riwayat tetap utuh | Diterapkan |

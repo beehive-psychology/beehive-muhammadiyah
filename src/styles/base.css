@@ -1,0 +1,2 @@
+/* Pembungkus mount tidak boleh memengaruhi tata letak: DOM efektif sama dengan situs lama. */
+#app { display: contents; }
