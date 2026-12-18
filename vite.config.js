@@ -11,6 +11,8 @@ export default defineConfig({
   // Path relatif: hasil build bisa ditaruh di akar domain maupun subfolder tanpa konfigurasi tambahan.
   base: './',
   plugins: [vue()],
+  // HTML di src/pages memuat skrip lewat /entries/...; alias ini menunjuknya ke src/entries (berlaku di dev dan build).
+  resolve: { alias: [{ find: /^\/entries\//, replacement: dariAkar('./src/entries/') }] },
   build: {
     outDir: dariAkar('./dist'),
     emptyOutDir: true,
