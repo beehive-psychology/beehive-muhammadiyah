@@ -140,7 +140,7 @@ beehive-muhammadiyah/
 | 3 | Data ke `src/data` + `lib/format.js`, tes data | **Selesai** (18 tes, termasuk perbandingan dengan `data.js` lama) |
 | 4 | Porting halaman laporan per komponen + tes paritas | **Selesai**: teks 50/50, gambar 40/40, 0 galat; rincian di [PARITY-REPORT.md](PARITY-REPORT.md) |
 | 5 | Porting dashboard demo (store, simulasi, dialog, Excel, QR) | Selesai |
-| 6 | Rapikan CSS, pertahankan cetak | Belum |
-| 7 | `DEPLOY.md`, contoh konfigurasi, README, hapus `legacy/` | Belum |
+| 6 | Rapikan CSS, pertahankan cetak | Ditunda (D-019) |
+| 7 | `DEPLOY.md`, contoh konfigurasi, README, verifikasi akhir | Selesai |
 
 Dokumen ini disepakati pengguna pada 2026-12-18 (pengguna meminta pengerjaan dilanjutkan); pertanyaan terbuka bagian 11 yang belum dijawab dicatat sebagai "Terbuka" di [DECISIONS.md](DECISIONS.md).

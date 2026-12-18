@@ -1,6 +1,40 @@
 # Beehive Muhammadiyah
-Buka folder hasil ekstraksi di VS Code. Buka index.html dengan Live Server untuk pengujian. Dashboard ada di demo.html. Login dan data peserta hanya simulasi. Jangan gunakan dokumen atau kredensial asli.
 
-Untuk GitHub Pages, unggah isi folder hasil ekstraksi ke repositori, termasuk laporan.js. Letakkan index.html di akar repositori. Pilih Settings > Pages > Deploy from a branch > main > / (root). Gunakan alamat situs yang ditampilkan. QR mengikuti alamat hosting saat dibuka melalui HTTPS. Penggunaan subdomain Beehive tetap memerlukan konfigurasi DNS terpisah oleh pengelola. Jangan gunakan dua target CNAME bersamaan.
+Laporan "Potret Potensi Generasi Muhammadiyah" (`index.html`) dan dashboard demo asesmen sekolah (`demo.html`). Situs statis berbasis Vue 3 + Vite, tanpa backend. Semua data demo fiktif: jangan memasukkan data siswa, dokumen, atau kredensial asli.
 
-Semua contoh laporan tertanam di laporan.js. Tidak perlu folder contoh.
+## Menjalankan
+
+```
+npm install
+npm run dev        # pengembangan, http://localhost:5173
+npm test           # tes unit
+npm run build      # menghasilkan dist/
+npm run preview    # mencoba hasil build
+```
+
+## Struktur
+
+```
+index.html, demo.html   pintu masuk dua halaman
+src/entries/            titik mulai tiap halaman
+src/views/              ReportView, DemoView
+src/components/         layout/, report/, demo/, shared/
+src/composables/        logika yang dipakai komponen laporan
+src/stores/demo.js      state dashboard demo (Pinia)
+src/lib/                simulasi, Excel, QR, format angka
+src/data/               data sekolah, minat, SDQ, narasi, peserta demo
+src/styles/             CSS
+public/                 aset statis (contoh laporan, kontak.png)
+tests/unit/             tes unit; tests/parity/ perbandingan dengan situs lama
+docs/                   AGENTS, PRD, keputusan, log, laporan paritas, DEPLOY
+deploy/                 contoh konfigurasi Nginx dan Apache
+```
+
+## Dokumentasi
+
+- Deploy: [docs/DEPLOY.md](docs/DEPLOY.md)
+- Panduan kontributor dan agen AI: [docs/AGENTS.md](docs/AGENTS.md)
+- Kebutuhan produk: [docs/PRD.md](docs/PRD.md)
+- Bukti bahwa isi dan fitur tidak berubah: [docs/PARITY-REPORT.md](docs/PARITY-REPORT.md)
+
+Pustaka QR berlisensi Apache-2.0 (`third-party/qr-license.txt`).

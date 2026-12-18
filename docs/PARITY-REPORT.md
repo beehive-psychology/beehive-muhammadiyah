@@ -23,6 +23,10 @@ Dibuat dengan `tests/parity/capture.mjs` dan `compare.mjs` (lihat [AGENTS.md](AG
 - **Gambar**: 27/27 lolos; jam dibekukan sehingga simulasi deterministik.
 - **Penyesuaian alat**: pemilih tombol laporan sekolah di `capture.mjs` diganti dari `[onclick^="schoolReport"]` ke `#sampleList button` (elemen yang sama di situs lama dan baru; atribut `onclick` tidak ada lagi di Vue). Teks dan gambar baseline tidak berubah.
 
+## Hasil akhir (2026-12-18)
+
+Build `dist/` melawan tag `v1-legacy`, dua halaman sekaligus: teks 132/132 identik, unduhan 13/13 identik, gambar 67/67 lolos, 0 galat baru. Dicek juga di subfolder (`/sub/`): tanpa respons gagal; transfer awal 0,26 MB (laporan) dan 0,13 MB (demo), dari lebih 12 MB di situs lama.
+
 ## Catatan metode
 - Server yang sama (`127.0.0.1:4173`) dipakai untuk situs lama dan baru agar tautan dan QR identik.
 - Waktu dibekukan di demo (clock palsu), animasi dimatikan, dan tangkapan menunggu scroll tenang (D-014).

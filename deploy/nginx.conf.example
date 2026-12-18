@@ -1,0 +1,26 @@
+# Contoh blok server untuk situs statis hasil `npm run build` (isi folder dist/).
+# Sesuaikan server_name, root, dan sertifikat. Situs bekerja juga di subfolder (mis. /muhammadiyah/).
+server {
+    listen 443 ssl http2;
+    server_name muhammadiyah.example.com;
+
+    ssl_certificate     /etc/ssl/certs/example.crt;
+    ssl_certificate_key /etc/ssl/private/example.key;
+
+    root /var/www/beehive-muhammadiyah;
+    index index.html;
+
+    # Berkas bernama hash di assets/ aman di-cache lama.
+    location /assets/ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+    }
+
+    # Halaman HTML dan berkas laporan: selalu cek versi terbaru.
+    location / {
+        add_header Cache-Control "no-cache";
+        try_files $uri $uri/ =404;
+    }
+
+    gzip on;
+    gzip_types text/css application/javascript application/json image/svg+xml;
+}
