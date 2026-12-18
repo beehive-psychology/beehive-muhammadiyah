@@ -1,0 +1,51 @@
+{
+ "index-pdf-pages": {
+  "pages": 11
+ },
+ "demo-desktop-roster-awal.xlsx": {
+  "file": "Demo-CFIT.xlsx",
+  "sha256": "a0ec60841b0947f52c7144aa04065f23d84050bbd4d071c2ee1c0a7302fc016c"
+ },
+ "demo-desktop-roster-akhir.xlsx": {
+  "file": "Demo-CFIT.xlsx",
+  "sha256": "cb23b70d26468eb81fa3facfa877ec680a09e21ed097a2a5e2359c9b48aa6d36"
+ },
+ "demo-desktop-qr": {
+  "sha256": "e6105c6c1de613245c66bd79470711e517da5e23724c5a7d1f67515f65d41ca6"
+ },
+ "demo-desktop-poster.png": {
+  "file": "Poster-Demo-CFIT.png",
+  "sha256": "a00dc649cfae5c870a0f0e78a138bf57d4f161554fc12abbaa4f5404bd7911ed"
+ },
+ "demo-desktop-future.xlsx": {
+  "file": "Demo-20261221-72.xlsx",
+  "sha256": "5f038e38b8fc35150b382c9587aa29542791aeff8195ee536ef813adb78f6fae"
+ },
+ "demo-desktop-past.xlsx": {
+  "file": "Demo-20261210-70.xlsx",
+  "sha256": "a79dafd13388b5ee7cc5ddf8f65c7c13c79d3b7c97b31ca3821d01a9a37c50ac"
+ },
+ "demo-mobile-roster-awal.xlsx": {
+  "file": "Demo-CFIT.xlsx",
+  "sha256": "a0ec60841b0947f52c7144aa04065f23d84050bbd4d071c2ee1c0a7302fc016c"
+ },
+ "demo-mobile-roster-akhir.xlsx": {
+  "file": "Demo-CFIT.xlsx",
+  "sha256": "cb23b70d26468eb81fa3facfa877ec680a09e21ed097a2a5e2359c9b48aa6d36"
+ },
+ "demo-mobile-qr": {
+  "sha256": "e6105c6c1de613245c66bd79470711e517da5e23724c5a7d1f67515f65d41ca6"
+ },
+ "demo-mobile-poster.png": {
+  "file": "Poster-Demo-CFIT.png",
+  "sha256": "a00dc649cfae5c870a0f0e78a138bf57d4f161554fc12abbaa4f5404bd7911ed"
+ },
+ "demo-mobile-future.xlsx": {
+  "file": "Demo-20261221-72.xlsx",
+  "sha256": "5f038e38b8fc35150b382c9587aa29542791aeff8195ee536ef813adb78f6fae"
+ },
+ "demo-mobile-past.xlsx": {
+  "file": "Demo-20261210-70.xlsx",
+  "sha256": "a79dafd13388b5ee7cc5ddf8f65c7c13c79d3b7c97b31ca3821d01a9a37c50ac"
+ }
+}

@@ -1,0 +1,21 @@
+# dependensi dan hasil build
+node_modules/
+dist/
+
+# situs lama: dibuat ulang dari tag v1-legacy (npm run legacy:prepare)
+legacy/
+
+# bukti paritas: gambar dan unduhan dibuat ulang; teks/hash/galat baseline ikut dikomit
+tests/parity/out/
+tests/parity/report/
+tests/parity/baseline/shots/
+tests/parity/baseline/downloads/
+
+# alat lokal
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

@@ -1,0 +1,22 @@
+{
+  "name": "beehive-muhammadiyah",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Laporan Potret Potensi Generasi Muhammadiyah dan dashboard demo asesmen (Beehive Psikologi).",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beehive-psychology/beehive-muhammadiyah.git"
+  },
+  "scripts": {
+    "legacy:prepare": "node scripts/prepare-legacy.mjs",
+    "legacy:serve": "node scripts/serve-static.mjs --dir legacy --port 4173",
+    "serve:dist": "node scripts/serve-static.mjs --dir dist --port 4173",
+    "parity:capture": "node tests/parity/capture.mjs --base http://127.0.0.1:4173",
+    "parity:compare": "node tests/parity/compare.mjs"
+  },
+  "devDependencies": {
+    "pixelmatch": "^8.0.0",
+    "playwright-core": "^1.66.1",
+    "pngjs": "^7.0.0"
+  }
+}
