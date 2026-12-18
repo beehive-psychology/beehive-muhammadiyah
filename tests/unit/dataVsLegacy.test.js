@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest'
+import { describe, it, expect, beforeAll } from 'vitest'
 import { existsSync, readFileSync } from 'node:fs'
 import vm from 'node:vm'
 import { schools, counts, tests, registered, iq } from '../../src/data/schools.js'
@@ -10,7 +10,10 @@ const LEGACY = 'legacy/data.js'
 
 // legacy/ dibuat dengan `npm run legacy:prepare`; tes dilewati bila belum ada.
 describe.skipIf(!existsSync(LEGACY))('data baru sama dengan data.js situs lama', () => {
-  const lama = vm.runInNewContext(`${readFileSync(LEGACY, 'utf8')}\n;({schools,counts,tests,registered,iq,interests,sdq,persen})`)
+  let lama
+  beforeAll(() => {
+    lama = vm.runInNewContext(`${readFileSync(LEGACY, 'utf8')}\n;({schools,counts,tests,registered,iq,interests,sdq,persen})`)
+  })
 
   it('larik data identik', () => {
     expect(schools).toEqual(lama.schools)
