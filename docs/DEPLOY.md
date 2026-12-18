@@ -12,7 +12,7 @@ npm test
 npm run build
 ```
 
-Hasilnya folder `dist/` (sekitar 9,7 MB, termasuk contoh laporan). Kirim isi folder itu ke admin server.
+Hasilnya folder `dist/` (sekitar 7 MB, termasuk contoh laporan). Kirim isi folder itu ke admin server.
 
 ## Memasang di server
 
