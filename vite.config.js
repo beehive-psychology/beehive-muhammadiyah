@@ -2,16 +2,22 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { fileURLToPath } from 'node:url'
 
-const page = name => fileURLToPath(new URL(`./${name}.html`, import.meta.url))
+const dariAkar = path => fileURLToPath(new URL(path, import.meta.url))
 
 export default defineConfig({
+  // Halaman HTML ada di src/pages; hasil build tetap dist/index.html dan dist/demo.html.
+  root: dariAkar('./src/pages'),
+  publicDir: dariAkar('./public'),
   // Path relatif: hasil build bisa ditaruh di akar domain maupun subfolder tanpa konfigurasi tambahan.
   base: './',
   plugins: [vue()],
   build: {
-    rollupOptions: { input: { index: page('index'), demo: page('demo') } }
+    outDir: dariAkar('./dist'),
+    emptyOutDir: true,
+    rollupOptions: { input: { index: dariAkar('./src/pages/index.html'), demo: dariAkar('./src/pages/demo.html') } }
   },
   test: {
+    root: dariAkar('./'),
     include: ['tests/unit/**/*.test.js'],
     environment: 'node',
     pool: 'forks',

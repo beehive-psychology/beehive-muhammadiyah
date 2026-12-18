@@ -15,7 +15,7 @@ npm run preview    # mencoba hasil build
 ## Struktur
 
 ```
-index.html, demo.html   pintu masuk dua halaman
+src/pages/              index.html dan demo.html (pintu masuk dua halaman)
 src/entries/            titik mulai tiap halaman
 src/views/              ReportView, DemoView
 src/components/         layout/, report/, demo/, shared/

@@ -86,7 +86,8 @@ beehive-muhammadiyah/
 ├─ docs/              AGENTS.md PRD.md DECISIONS.md FEATURE-INVENTORY.md PARITY-REPORT.md DEPLOY.md log/
 ├─ deploy/            nginx.conf.example, .htaccess.example
 ├─ third-party/       qr-license.txt
-├─ index.html  demo.html  vite.config.js  package.json  .gitignore  .editorconfig  README.md
+├─ src/pages/         index.html  demo.html (root Vite; hasil build tetap dist/index.html dan dist/demo.html)
+├─ vite.config.js  package.json  package-lock.json  .gitignore  .editorconfig  README.md
 ```
 
 ## 7. Kebutuhan non-fungsional

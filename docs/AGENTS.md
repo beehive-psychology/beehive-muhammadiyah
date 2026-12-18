@@ -13,7 +13,7 @@ Migrasi dari HTML + JS global ke **Vue 3 + Vite (JavaScript)**. Fase 0-5 selesai
 - cabang `migrasi-vue`, tag `v1-legacy` (commit awal = situs lama);
 - `legacy/` = salinan situs lama dari tag (**baca saja**, tidak dikomit, dibuat dengan `npm run legacy:prepare`);
 - `tests/parity/` = `capture.mjs` (penangkap), `compare.mjs` (pembanding), `baseline/` (teks, hash, galat dikomit; gambar dibuat ulang);
-- halaman laporan sudah berupa komponen Vue dan lulus paritas; `demo.html` masih placeholder. Status tiap fase ada di [PRD.md](PRD.md) bagian 12; hasil paritas di [PARITY-REPORT.md](PARITY-REPORT.md).
+- kedua halaman (laporan dan demo) sudah berupa komponen Vue dan lulus paritas; HTML-nya ada di `src/pages/`, hasil build tetap `dist/index.html` dan `dist/demo.html`. Status tiap fase ada di [PRD.md](PRD.md) bagian 12; hasil paritas di [PARITY-REPORT.md](PARITY-REPORT.md).
 
 ## 3. Peta repo
 Saat ini (situs lama, di akar dan di `legacy/`):
