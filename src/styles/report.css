@@ -368,7 +368,7 @@ footer a {
   }
   small {
     letter-spacing:.8px;
-    font-size:10px;
+    font-size:11px;
   }
   .item {
     font-size:12px;
@@ -729,7 +729,7 @@ article:before {
 
 .lead small, #focus small {
   color:var(--sky);
-  font-size:10px;
+  font-size:11px;
   letter-spacing:1.7px;
 }
 
@@ -1042,14 +1042,14 @@ h1 i {
     font-size:12px;
   }
   .lead small {
-    font-size:9px;
+    font-size:11px;
     letter-spacing:.9px;
   }
   .numbers b {
     font-size:28px;
   }
   .columns>div {
-    font-size:9px;
+    font-size:11px;
   }
   main.wrap {
     width:94%;
@@ -1496,5 +1496,29 @@ nav {
   }
   header .wrap strong svg {
     width:24px;
+  }
+}
+
+/* ===== 6. Aksesibilitas: fokus keyboard dan area sentuh ===== */
+
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline:3px solid var(--blue-accent);
+  outline-offset:2px;
+}
+
+/* Di atas latar gelap, biru tidak terbaca. */
+article :focus-visible, .support :focus-visible {
+  outline-color:var(--mint);
+}
+
+/* Perbesar area sentuh tanpa mengubah tampilan: pseudo-element transparan yang meluas ke luar kontrol. */
+@media(pointer:coarse) {
+  nav a, .entry a, .entry button, #keys button, .tabs button, .readerBar button, summary {
+    position:relative;
+  }
+  nav a:after, .entry a:after, .entry button:after, #keys button:after, .tabs button:after, .readerBar button:after {
+    content:"";
+    position:absolute;
+    inset:-8px -4px;
   }
 }

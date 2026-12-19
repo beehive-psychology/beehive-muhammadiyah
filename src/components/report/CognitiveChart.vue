@@ -13,7 +13,7 @@ const allGroups = counts.map((_, i) => i)
 const total = i => groupTotal(i)
 const visible = computed(() => allGroups.filter(i => !level.value || groupLevel[i] + 1 === level.value))
 const tableCells = i => [schools[i], tests[i], registered[i], total(i), ...counts[i], iq[i]]
-const barStyle = (n, j) => 'flex:' + n + ';min-width:0;font-size:clamp(9px,1vw,13px);background:' + colors[j] + ';color:' + (j === 1 ? '#192539' : 'white')
+const barStyle = (n, j) => 'flex:' + n + ';min-width:0;font-size:clamp(11px,1vw,13px);background:' + colors[j] + ';color:' + (j === 1 ? '#192539' : 'white')
 
 // Saat dicetak, tabel lengkap (#full) ikut tampil dan filter dikembalikan ke semua jenjang; dipulihkan setelah cetak.
 let previous
