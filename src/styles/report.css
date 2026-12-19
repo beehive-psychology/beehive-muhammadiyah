@@ -371,10 +371,10 @@ body {
   max-width:1080px;
 }
 
-main {
+main.wrap {
   background:white;
   padding:0 5% 1px;
-  margin-top:28px!important;
+  margin-top:28px;
   border-top:5px solid var(--blue-accent);
   box-shadow:0 2px 18px #2233660a;
   counter-reset:chapter;
@@ -515,7 +515,7 @@ section>select {
 @media(max-width:740px) {
   main.wrap {
     width:100%;
-    margin-top:0!important;
+    margin-top:0;
   }
   .numbers {
     grid-template-columns:1fr 1fr;
@@ -963,7 +963,7 @@ h1 i {
   }
   main.wrap {
     width:94%;
-    margin-top:15px!important;
+    margin-top:15px;
   }
   section {
     padding:22px 5%;
@@ -1278,7 +1278,7 @@ nav {
 #chart .bar span {
   font-variant-numeric:tabular-nums;
   white-space:nowrap;
-  min-width:0!important;
+  min-width:0;
   overflow:hidden;
   container-type:inline-size;
   height:32px;
