@@ -1,3 +1,13 @@
+/* Berkas ini berlapis: tiap blok di bawah menimpa blok sebelumnya. Urutan harus dipertahankan.
+   1. Dasar    : reset, header, kartu, tabel, grafik batang (gaya awal)
+   2. Tema biru: warna dan ukuran final laporan (menimpa dasar)
+   3. Hero     : hero gelap, cincin, variasi layar dan cetak
+   4. Komponen : panduan, rencana 90 hari, jenjang, contoh laporan
+   5. Sisipan  : perbaikan kecil per komponen dan responsif
+   Warna merek ada di base.css (:root). */
+
+/* ===== 1. Dasar ===== */
+
 * {
   box-sizing:border-box;
 }
@@ -80,7 +90,7 @@ button:hover, select:hover {
 }
 
 article, section, .stats, dialog {
-  border:1px solid #dfe9e5;
+  border:1px solid var(--line-soft);
   border-radius:20px;
   background:white;
   margin-top:24px;
@@ -141,7 +151,7 @@ p {
 .item {
   width:25%;
   padding-left:3%;
-  border-right:1px solid #dfe9e5;
+  border-right:1px solid var(--line-soft);
   color:#56706d;
   font-size:14px;
 }
@@ -393,9 +403,11 @@ footer a {
   }
 }
 
+/* ===== 2. Tema biru (menimpa dasar) ===== */
+
 body {
   background:#f3f5f8;
-  color:#18283f;
+  color:var(--text-navy);
   font-family:var(--font);
 }
 
@@ -407,7 +419,7 @@ main {
   background:white;
   padding:0 5% 1px;
   margin-top:28px!important;
-  border-top:5px solid #1c63be;
+  border-top:5px solid var(--blue-accent);
   box-shadow:0 2px 18px #2233660a;
 }
 
@@ -431,7 +443,7 @@ h1 {
 }
 
 small, a.active, a:hover, button, select {
-  color:#1554a3;
+  color:var(--blue-link);
 }
 
 button, select {
@@ -443,7 +455,7 @@ button:hover, select:hover, .tabs, th {
 }
 
 header button, .tabs [aria-pressed=true] {
-  background:#185bb2;
+  background:var(--blue);
   color:white;
 }
 
@@ -487,7 +499,7 @@ aside {
   font-size:34px;
   line-height:1.2;
   letter-spacing:-1px;
-  color:#185bb2;
+  color:var(--blue);
 }
 
 main {
@@ -499,7 +511,7 @@ section h2:before {
   content:counter(chapter,decimal-leading-zero);
   font-size:15px;
   vertical-align:middle;
-  color:#1c63be;
+  color:var(--blue-accent);
   margin-right:15px;
   letter-spacing:1px;
 }
@@ -667,6 +679,8 @@ section>select {
   }
 }
 
+/* ===== 3. Hero dan cincin ===== */
+
 article {
   display:block;
 }
@@ -686,7 +700,7 @@ article {
 }
 
 article {
-  background:radial-gradient(ellipse at 75% 120%,#235fa9,transparent 60%),linear-gradient(120deg,#101f44,#183979);
+  background:radial-gradient(ellipse at 75% 120%,#235fa9,transparent 60%),linear-gradient(120deg,var(--navy),#183979);
   color:white;
   display:grid;
   grid-template-columns:1.04fr 1fr;
@@ -709,7 +723,7 @@ article:before {
 }
 
 .lead small, #focus small {
-  color:#c6ddff;
+  color:var(--sky);
   font-size:10px;
   letter-spacing:1.7px;
 }
@@ -731,7 +745,7 @@ h1 {
 
 h1 i {
   display:inline;
-  color:#87efd7;
+  color:var(--mint);
   background:none;
   font-family:var(--font);
   font-style:normal;
@@ -791,7 +805,7 @@ h1 i {
 }
 
 #focus em {
-  color:#c6ddff;
+  color:var(--sky);
 }
 
 #keys {
@@ -871,7 +885,7 @@ h1 i {
   display:inline;
   font-size:inherit;
   letter-spacing:0;
-  color:#18283f;
+  color:var(--text-navy);
 }
 
 .columns {
@@ -1104,6 +1118,8 @@ h1 i {
   }
 }
 
+/* ===== 4. Komponen: pembacaan, langkah, dukungan ===== */
+
 nav {
   gap:17px;
 }
@@ -1128,7 +1144,7 @@ nav {
   display:block;
   font-size:17px;
   margin-bottom:5px;
-  color:#153762;
+  color:var(--blue-ink);
 }
 
 .reading a {
@@ -1166,7 +1182,7 @@ nav {
 }
 
 .support {
-  background:linear-gradient(120deg,#101f44,#194889);
+  background:linear-gradient(120deg,var(--navy),#194889);
   color:#e3efff;
   padding:30px;
   border-radius:16px;
@@ -1174,7 +1190,7 @@ nav {
 }
 
 .support small, .outputs b {
-  color:#87efd7;
+  color:var(--mint);
 }
 
 .support h3 {
@@ -1251,6 +1267,8 @@ nav {
   }
 }
 
+/* ===== 4b. Jenjang dan panduan ===== */
+
 .levelRow {
   width:100%;
   display:grid;
@@ -1272,7 +1290,7 @@ nav {
 
 .levelRow .bar span {
   height:14px;
-  background:#1c63be;
+  background:var(--blue-accent);
   border-radius:4px;
 }
 
@@ -1299,7 +1317,7 @@ nav {
   counter-increment:step;
   content:counter(step,decimal-leading-zero);
   font-weight:700;
-  color:#185bb2;
+  color:var(--blue);
 }
 
 .ending {
@@ -1317,8 +1335,8 @@ nav {
 }
 
 .ending .wa {
-  background:#87efd7;
-  color:#153762;
+  background:var(--mint);
+  color:var(--blue-ink);
   border-radius:9px;
   padding:10px 15px;
   width:fit-content;
@@ -1346,6 +1364,8 @@ nav {
   padding:6px;
   font-size:12px;
 }
+
+/* ===== 5. Sisipan per komponen dan responsif ===== */
 
 #chart .bar span {
   font-variant-numeric:tabular-nums;
@@ -1441,7 +1461,7 @@ nav {
 }
 
 .entry a {
-  color:#1554a3;
+  color:var(--blue-link);
 }
 
 @media(min-width:1081px) and (max-width:1230px) {

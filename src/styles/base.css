@@ -7,4 +7,17 @@
 @font-face { font-family: 'Space Grotesk'; font-weight: 600; font-display: swap; src: url('../assets/fonts/SpaceGrotesk-600.ttf') format('truetype'); }
 @font-face { font-family: 'Space Grotesk'; font-weight: 700; font-display: swap; src: url('../assets/fonts/SpaceGrotesk-700.ttf') format('truetype'); }
 
-:root { --font: 'Space Grotesk', 'Segoe UI', Arial, sans-serif; }
+:root {
+  --font: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+
+  /* Palet laporan dan pembaca PDF. Demo memakai variabel sendiri di body (demo.css). */
+  --blue: #185bb2;        /* aksi utama, tombol, angka sorotan */
+  --blue-accent: #1c63be; /* garis atas, penomor bab, batang grafik */
+  --blue-link: #1554a3;   /* tautan dan label kecil */
+  --blue-ink: #153762;    /* judul kecil di dalam kartu */
+  --navy: #101f44;        /* hero dan kartu gelap */
+  --text-navy: #18283f;   /* teks dasar */
+  --mint: #87efd7;        /* sorotan di atas latar gelap */
+  --sky: #c6ddff;         /* teks pendamping di atas latar gelap */
+  --line-soft: #dfe9e5;   /* garis tipis kartu */
+}

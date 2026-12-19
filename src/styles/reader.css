@@ -58,7 +58,7 @@
 }
 
 .example .primary {
-  background:#185bb2;
+  background:var(--blue);
   color:white;
 }
 

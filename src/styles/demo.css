@@ -1,8 +1,12 @@
+/* Dasbor demo. Variabel tema (terang/gelap) ada di blok body di bawah; body.dark menimpanya. */
+
 * {
   box-sizing:border-box;
 }
 
 body {
+  --ok:#0db986;      /* selesai, progres */
+  --danger:#c0392b;  /* galat, tidak mengikuti */
   --bg:#f2eee5;
   --paper:#fffdf9;
   --ink:#0d1d36;
@@ -288,7 +292,7 @@ p {
 
 .track div {
   height:10px;
-  background:#0db986;
+  background:var(--ok);
   border-radius:6px;
 }
 
@@ -602,7 +606,7 @@ dialog::backdrop {
 }
 
 .st[data-s="Selesai"]:before {
-  background:#0db986;
+  background:var(--ok);
 }
 
 .st[data-s="Tidak mengikuti"]:before {
@@ -789,9 +793,9 @@ header #exit[hidden] {
 }
 
 header #exit:hover {
-  color:#c0392b;
-  border-color:#c0392b;
-  background:color-mix(in srgb,#c0392b 8%,var(--paper));
+  color:var(--danger);
+  border-color:var(--danger);
+  background:color-mix(in srgb,var(--danger) 8%,var(--paper));
 }
 
 svg.i {
