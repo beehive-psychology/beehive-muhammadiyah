@@ -149,6 +149,51 @@
     animation:rv-swap .4s cubic-bezier(.2,.7,.2,1) both;
   }
 
+  /* Ganti fokus rencana 90 hari: judul memudar, tiga kolom masuk bertahap, garis atas menyapu seperti lini waktu,
+     kotak keputusan menyusul. Rencana yang baru ditampilkan (hidden dilepas) memulai animasi ulang tiap ganti tab;
+     kelas `touched` baru ada setelah klik pertama, jadi muat awal tidak beranimasi dua kali. --i = urutan kolom.
+     Garis atas dipindah dari border ke ::before agar bisa disapu tanpa memotong teks. */
+  @keyframes plan-sweep {
+    from {
+      transform:scaleX(0);
+    }
+  }
+  #choices button {
+    transition:background-color .25s ease, color .25s ease, border-color .25s ease;
+  }
+  #plans .steps>div {
+    position:relative;
+    border-top:0;
+    padding-top:18px;
+  }
+  #plans .steps>div::before {
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    top:0;
+    height:3px;
+    background:#3471ca;
+    transform-origin:left;
+  }
+  #plans.touched .plan:not([hidden]) h3 {
+    animation:rv-swap .4s cubic-bezier(.2,.7,.2,1) both;
+  }
+  #plans.touched .plan:not([hidden]) h3+p {
+    animation:rv-swap .4s cubic-bezier(.2,.7,.2,1) .06s both;
+  }
+  #plans.touched .plan:not([hidden]) .steps>div {
+    animation:rv-up .5s cubic-bezier(.2,.7,.2,1) both;
+    animation-delay:calc(.12s + var(--i, 0) * 70ms);
+  }
+  #plans.touched .plan:not([hidden]) .steps>div::before {
+    animation:plan-sweep .6s cubic-bezier(.2,.7,.2,1) both;
+    animation-delay:calc(.1s + var(--i, 0) * 70ms);
+  }
+  #plans.touched .plan:not([hidden]) aside {
+    animation:rv-swap .45s cubic-bezier(.2,.7,.2,1) .42s both;
+  }
+
   /* Jeda bertahap, maksimum enam elemen agar tidak terasa lambat. */
   .rv.in .levelRow:nth-child(2) .bar>span { animation-delay:.25s }
   .rv.in .levelRow:nth-child(3) .bar>span { animation-delay:.3s }
@@ -163,5 +208,12 @@
     transform:none!important;
     clip-path:none!important;
     animation:none!important;
+  }
+  #plans .steps>div {
+    border-top:3px solid #3471ca;
+    padding-top:15px;
+  }
+  #plans .steps>div::before {
+    display:none;
   }
 }
