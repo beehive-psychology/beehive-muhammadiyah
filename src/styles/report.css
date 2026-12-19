@@ -24,8 +24,6 @@ html {
 
 body {
   margin:0;
-  background:#f5f8f7;
-  color:#153e39;
   font:15px/1.55 var(--font);
 }
 
@@ -62,36 +60,25 @@ strong {
   letter-spacing:-.6px;
 }
 
-nav {
-  gap:26px;
-}
-
 a {
-  color:#54706b;
   text-decoration:none;
   font-weight:600;
   font-size:14px;
 }
 
 a:hover, a.active {
-  color:#007864;
   text-decoration:underline;
   text-underline-offset:9px;
 }
 
 button, select {
   font:600 14px var(--font);
-  color:#17594f;
   background:white;
   border:1px solid #d6e3df;
   padding:10px 15px;
   border-radius:9px;
   cursor:pointer;
   max-width:100%;
-}
-
-button:hover, select:hover {
-  background:#e3f4ec;
 }
 
 article, section, .stats, dialog {
@@ -103,11 +90,7 @@ article, section, .stats, dialog {
 }
 
 article {
-  position:relative;
   overflow:hidden;
-  background:linear-gradient(100deg,#e2f4ec,#d6efea);
-  padding:40px;
-  border:0;
 }
 
 #school {
@@ -126,18 +109,13 @@ small {
   font-size:11px;
   letter-spacing:1.6px;
   font-weight:700;
-  color:#147966;
 }
 
 h1 {
-  font-size:clamp(34px,3.6vw,50px);
   line-height:1.09;
-  letter-spacing:-2px;
-  margin:16px 0;
 }
 
 p {
-  color:#59706e;
   margin:6px 0 18px;
 }
 
@@ -187,7 +165,6 @@ h2 {
 }
 
 .tabs {
-  background:#f0f5f3;
   padding:4px;
   border-radius:11px;
   gap:3px;
@@ -199,11 +176,6 @@ h2 {
   background:none;
   border:none;
   color:#536b67;
-}
-
-.tabs [aria-pressed=true] {
-  background:#106f60;
-  color:white;
 }
 
 .tools {
@@ -235,10 +207,8 @@ i {
 }
 
 .bar {
-  border-radius:7px;
   overflow:hidden;
   gap:2px;
-  background:#edf4f2;
 }
 
 .bar span {
@@ -255,12 +225,10 @@ i {
 em {
   display:block;
   font:13px/1.6 var(--font);
-  color:#617774;
 }
 
 details {
   margin-top:18px;
-  color:#496862;
 }
 
 summary {
@@ -279,13 +247,8 @@ table {
 }
 
 td, th {
-  padding:12px;
   text-align:left;
   border-bottom:1px solid #ddeae7;
-}
-
-th {
-  background:#eff6f3;
 }
 
 #stories, section>select {
@@ -304,7 +267,6 @@ dialog::backdrop {
 
 footer {
   padding:34px 0;
-  color:#52726d;
 }
 
 footer a {
@@ -317,7 +279,6 @@ footer a {
     width:100%;
     overflow:auto;
     padding:8px 0 12px;
-    gap:20px;
   }
   header .wrap {
     padding-top:10px;
@@ -339,9 +300,6 @@ footer a {
 }
 
 @media(max-width:720px) {
-  article, section {
-    padding:21px;
-  }
   .intro {
     max-width:none;
   }
@@ -355,7 +313,6 @@ footer a {
     display:block;
   }
   article {
-    display:flex;
     flex-direction:column-reverse;
   }
   strong {
@@ -402,12 +359,6 @@ footer a {
   }
 }
 
-@media(max-width:720px) {
-  #chart .bar span {
-    min-width:21px!important;
-  }
-}
-
 /* ===== 2. Tema biru (menimpa dasar) ===== */
 
 body {
@@ -444,7 +395,6 @@ article {
 h1 {
   font-size:clamp(33px,4vw,49px);
   max-width:770px;
-  letter-spacing:-1.6px;
 }
 
 small, a.active, a:hover, button, select {
@@ -487,24 +437,17 @@ aside {
 }
 
 .numbers {
-  display:grid;
   grid-template-columns:repeat(4,1fr);
-  margin:26px 0;
   row-gap:16px;
 }
 
 .numbers div {
   border-left:1px solid #cedaea;
-  padding-left:20px;
-  color:#536177;
 }
 
 .numbers b {
   display:block;
-  font-size:34px;
   line-height:1.2;
-  letter-spacing:-1px;
-  color:var(--blue);
 }
 
 main {
@@ -580,17 +523,11 @@ section>select {
   .numbers {
     grid-template-columns:1fr 1fr;
   }
-  .numbers b {
-    font-size:28px;
-  }
   article p {
     font-size:15px;
   }
   header strong {
     font-size:14px;
-  }
-  h1 {
-    letter-spacing:-1px;
   }
   nav {
     font-size:13px;
@@ -602,9 +539,9 @@ section>select {
 
 @media print {
   @page {
-    size:A4;
-    margin:14mm;
-  }
+      size:A4;
+      margin:14mm;
+    }
   * {
     print-color-adjust:exact;
     -webkit-print-color-adjust:exact;
@@ -624,9 +561,6 @@ section>select {
   article, section {
     padding:12px 0;
   }
-  h1 {
-    font-size:25pt;
-  }
   h2 {
     font-size:17pt;
   }
@@ -639,10 +573,6 @@ section>select {
   }
   .numbers {
     grid-template-columns:repeat(4,1fr);
-    margin:12px 0;
-  }
-  .numbers b {
-    font-size:19pt;
   }
   #full {
     display:block;
@@ -685,16 +615,6 @@ section>select {
 }
 
 /* ===== 3. Hero dan cincin ===== */
-
-article {
-  display:block;
-}
-
-@media(min-width:961px) and (max-width:1090px) {
-  nav {
-    gap:15px;
-  }
-}
 
 #progress {
   height:3px;
@@ -804,7 +724,6 @@ h1 i {
 }
 
 #focus b {
-  font-size:clamp(40px,4.5vw,60px);
   letter-spacing:-3px;
   line-height:1.16;
 }
@@ -824,8 +743,6 @@ h1 i {
   background:transparent;
   border:1px solid transparent;
   color:white;
-  font-size:13px;
-  padding:8px;
   font-weight:400;
 }
 
@@ -1037,10 +954,6 @@ h1 i {
   .wheel {
     width:min(285px,94%);
   }
-  #keys button {
-    padding:5px;
-    font-size:12px;
-  }
   .lead small {
     font-size:11px;
     letter-spacing:.9px;
@@ -1068,21 +981,21 @@ h1 i {
     animation:openRing .85s ease-out .18s both;
   }
   @keyframes openRing {
-    from {
-      transform:rotate(-28deg) scale(.87);
-      opacity:0;
+      from {
+        transform:rotate(-28deg) scale(.87);
+        opacity:0;
+      }
     }
-  }
   .st {
     animation:rise .7s cubic-bezier(.2,.7,.2,1) both;
     animation-delay:calc(var(--i) * 45ms);
   }
   @keyframes rise {
-    from {
-      opacity:0;
-      transform:translateY(10px);
+      from {
+        opacity:0;
+        transform:translateY(10px);
+      }
     }
-  }
 }
 
 @media print {
@@ -1100,13 +1013,6 @@ h1 i {
   }
   .numbers b {
     font-size:20pt;
-  }
-  #keys button {
-    font-size:8pt;
-    padding:2px;
-  }
-  #focus b {
-    font-size:26px;
   }
   #focus, #focus em {
     font-size:10px;
@@ -1507,11 +1413,13 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 }
 
 /* Di atas latar gelap, biru tidak terbaca. */
+
 article :focus-visible, .support :focus-visible {
   outline-color:var(--mint);
 }
 
 /* Perbesar area sentuh tanpa mengubah tampilan: pseudo-element transparan yang meluas ke luar kontrol. */
+
 @media(pointer:coarse) {
   nav a, .entry a, .entry button, #keys button, .tabs button, .readerBar button, summary {
     position:relative;
