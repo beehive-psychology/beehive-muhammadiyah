@@ -5,9 +5,11 @@
 }
 
 body {
+  /* selesai, progres */
   --ok:#0db986;
-  /* selesai, progres */ --danger:#c0392b;
-  /* galat, tidak mengikuti */ --bg:#f2eee5;
+  /* galat, tidak mengikuti */
+  --danger:#c0392b;
+  --bg:#f2eee5;
   --paper:#fffdf9;
   --ink:#0d1d36;
   --soft:#506581;
