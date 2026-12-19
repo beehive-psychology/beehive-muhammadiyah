@@ -19,6 +19,12 @@
       clip-path:inset(0 100% 0 0);
     }
   }
+  @keyframes rv-swap {
+    from {
+      opacity:0;
+      transform:translateY(4px);
+    }
+  }
   @keyframes rv-y {
     from {
       transform:scaleY(0);
@@ -53,6 +59,15 @@
   .rv.in .columns>div>div {
     transform-origin:bottom;
     animation:rv-y .8s cubic-bezier(.2,.7,.2,1) .2s both;
+  }
+
+  /* Ganti kelompok lewat dropdown: bar meluncur dari nilai lama, catatan memudar masuk.
+     Transisi lebar tidak bentrok dengan animasi scaleX saat bagian pertama tampil (properti berbeda). */
+  .row>div>.bar>div {
+    transition:width .6s cubic-bezier(.2,.7,.2,1);
+  }
+  .swap {
+    animation:rv-swap .4s cubic-bezier(.2,.7,.2,1) both;
   }
 
   /* Jeda bertahap, maksimum enam elemen agar tidak terasa lambat. */
