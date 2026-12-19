@@ -25,11 +25,6 @@
       transform:translateY(4px);
     }
   }
-  @keyframes rv-y {
-    from {
-      transform:scaleY(0);
-    }
-  }
 
   main>section.rv:not(.in) {
     opacity:0;
@@ -51,9 +46,6 @@
   }
   .rv:not(.in) #chart .bar span {
     clip-path:inset(0 100% 0 0);
-  }
-  .rv:not(.in) .columns>div>div {
-    transform:scaleY(0);
   }
   .rv.in .levelRow .bar>span, .rv.in .row>div>.bar>div {
     transform-origin:left;
@@ -86,9 +78,66 @@
     opacity:0;
     transform:translateY(-6px);
   }
-  .rv.in .columns>div>div {
+
+  /* Grafik batang Kelas 1–6: dipicu sendiri oleh useReveal (kelas `rv`/`in` ada di .columns, bukan di bagiannya).
+     Garis bantu menyapu, batang tumbuh dari kiri ke kanan (hijau/CPM dulu, lalu biru/CFIT), persen berhitung
+     (StoryChapters.vue) dan label memudar naik. --i = urutan kolom. Garis bantu dipindah ke ::before agar bisa disapu. */
+  @keyframes rv-bar-y {
+    from {
+      transform:scaleY(0);
+    }
+  }
+  @keyframes rv-pct {
+    from {
+      opacity:0;
+      transform:translateY(8px) scaleY(1.23);
+    }
+  }
+  .columns {
+    position:relative;
+    background:none;
+  }
+  .columns::before {
+    content:"";
+    position:absolute;
+    inset:33px 0 54px;
+    background:repeating-linear-gradient(to top,#e4eaf5 0 1px,transparent 1px 39px);
+    pointer-events:none;
+  }
+  .columns.rv:not(.in)::before {
+    clip-path:inset(0 100% 0 0);
+  }
+  .columns.rv:not(.in)>div>div {
+    transform:scaleY(0);
+  }
+  .columns.rv:not(.in) b, .columns.rv:not(.in) .lbl {
+    opacity:0;
+  }
+  .columns.rv.in::before {
+    animation:rv-wipe .9s cubic-bezier(.2,.7,.2,1) backwards;
+  }
+  .columns.rv.in>div>div {
     transform-origin:bottom;
-    animation:rv-y .8s cubic-bezier(.2,.7,.2,1) .2s both;
+    animation:rv-bar-y .8s cubic-bezier(.2,.7,.2,1) backwards;
+    animation-delay:calc(var(--i, 0) * 90ms + 200ms);
+  }
+  .columns.rv.in>div:nth-child(n+3)>div {
+    animation-delay:calc(var(--i, 0) * 90ms + 650ms);
+  }
+  .columns.rv.in b {
+    animation:rv-pct .5s cubic-bezier(.2,.7,.2,1) backwards;
+    animation-delay:calc(var(--i, 0) * 90ms + 700ms);
+  }
+  .columns.rv.in .lbl {
+    animation:rv-swap .5s cubic-bezier(.2,.7,.2,1) backwards;
+    animation-delay:calc(var(--i, 0) * 90ms + 500ms);
+  }
+  /* Hover: batang terangkat dan sedikit lebih terang (kecerahan sudah ada di report.css). */
+  .columns>div>div {
+    transition:transform .2s ease, filter .2s ease;
+  }
+  .columns>div:hover>div {
+    transform:translateY(-3px) scaleY(.81);
   }
 
   /* Ganti kelompok lewat dropdown: bar meluncur dari nilai lama, catatan memudar masuk.
@@ -101,11 +150,11 @@
   }
 
   /* Jeda bertahap, maksimum enam elemen agar tidak terasa lambat. */
-  .rv.in .levelRow:nth-child(2) .bar>span, .rv.in .columns>div:nth-child(2)>div { animation-delay:.25s }
-  .rv.in .levelRow:nth-child(3) .bar>span, .rv.in .columns>div:nth-child(3)>div { animation-delay:.3s }
-  .rv.in .levelRow:nth-child(4) .bar>span, .rv.in .columns>div:nth-child(4)>div { animation-delay:.35s }
-  .rv.in .levelRow:nth-child(5) .bar>span, .rv.in .columns>div:nth-child(5)>div { animation-delay:.4s }
-  .rv.in .levelRow:nth-child(n+6) .bar>span, .rv.in .columns>div:nth-child(n+6)>div { animation-delay:.45s }
+  .rv.in .levelRow:nth-child(2) .bar>span { animation-delay:.25s }
+  .rv.in .levelRow:nth-child(3) .bar>span { animation-delay:.3s }
+  .rv.in .levelRow:nth-child(4) .bar>span { animation-delay:.35s }
+  .rv.in .levelRow:nth-child(5) .bar>span { animation-delay:.4s }
+  .rv.in .levelRow:nth-child(n+6) .bar>span { animation-delay:.45s }
 }
 
 @media print {
