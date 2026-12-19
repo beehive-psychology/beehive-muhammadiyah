@@ -1344,12 +1344,6 @@ nav {
   }
 }
 
-@media(max-width:520px) {
-  .lead h1 {
-    font-size:clamp(30px,9vw,42px);
-  }
-}
-
 @media print {
   #chart .bar span {
     height:21px;
@@ -1379,6 +1373,9 @@ nav {
 }
 
 @media(max-width:530px) {
+  .lead h1 {
+    font-size:clamp(30px,9vw,42px);
+  }
   .entry {
     gap:7px;
   }
