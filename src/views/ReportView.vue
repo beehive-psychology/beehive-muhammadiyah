@@ -14,6 +14,9 @@ import ActionPlan from '../components/report/ActionPlan.vue'
 import DataNotes from '../components/report/DataNotes.vue'
 import ContactCta from '../components/report/ContactCta.vue'
 import ReportReader from '../components/shared/ReportReader.vue'
+import { useReveal } from '../composables/useReveal.js'
+
+useReveal()
 </script>
 
 <template>

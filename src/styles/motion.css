@@ -1,0 +1,72 @@
+/* Animasi masuk saat scroll (dipasang useReveal.js). Hanya opacity dan transform.
+   Keadaan awal berlaku hanya di bawah `.rv:not(.in)`, jadi isi yang dirender ulang
+   (filter grafik, ganti rencana) di bagian yang sudah tampil tidak ikut tersembunyi. */
+
+@media(prefers-reduced-motion:no-preference) and (scripting:enabled) {
+  @keyframes rv-up {
+    from {
+      opacity:0;
+      transform:translateY(16px);
+    }
+  }
+  @keyframes rv-x {
+    from {
+      transform:scaleX(0);
+    }
+  }
+  @keyframes rv-wipe {
+    from {
+      clip-path:inset(0 100% 0 0);
+    }
+  }
+  @keyframes rv-y {
+    from {
+      transform:scaleY(0);
+    }
+  }
+
+  main>section.rv:not(.in) {
+    opacity:0;
+  }
+  main>section.rv.in {
+    animation:rv-up .6s cubic-bezier(.2,.7,.2,1) both;
+  }
+
+  /* Batang tumbuh dari kiri / dari bawah. Animasi hanya berjalan sekali, saat bagian pertama kali tampil. */
+  .rv:not(.in) .levelRow .bar>span, .rv:not(.in) .row>div>.bar>div {
+    transform:scaleX(0);
+  }
+  /* Segmen grafik berisi teks: disapu dari kiri (clip-path) supaya angka tidak ikut tergencet. */
+  .rv:not(.in) #chart .bar {
+    clip-path:inset(0 100% 0 0);
+  }
+  .rv:not(.in) .columns>div>div {
+    transform:scaleY(0);
+  }
+  .rv.in .levelRow .bar>span, .rv.in .row>div>.bar>div {
+    transform-origin:left;
+    animation:rv-x .8s cubic-bezier(.2,.7,.2,1) .15s both;
+  }
+  .rv.in #chart .bar {
+    animation:rv-wipe .9s cubic-bezier(.2,.7,.2,1) .15s both;
+  }
+  .rv.in .columns>div>div {
+    transform-origin:bottom;
+    animation:rv-y .8s cubic-bezier(.2,.7,.2,1) .2s both;
+  }
+
+  /* Jeda bertahap, maksimum enam elemen agar tidak terasa lambat. */
+  .rv.in .levelRow:nth-child(2) .bar>span, .rv.in .columns>div:nth-child(2)>div { animation-delay:.25s }
+  .rv.in .levelRow:nth-child(3) .bar>span, .rv.in .columns>div:nth-child(3)>div { animation-delay:.3s }
+  .rv.in .levelRow:nth-child(4) .bar>span, .rv.in .columns>div:nth-child(4)>div { animation-delay:.35s }
+  .rv.in .levelRow:nth-child(5) .bar>span, .rv.in .columns>div:nth-child(5)>div { animation-delay:.4s }
+  .rv.in .levelRow:nth-child(n+6) .bar>span, .rv.in .columns>div:nth-child(n+6)>div { animation-delay:.45s }
+}
+
+@media print {
+  main>section.rv, main>section.rv * {
+    opacity:1!important;
+    transform:none!important;
+    animation:none!important;
+  }
+}
