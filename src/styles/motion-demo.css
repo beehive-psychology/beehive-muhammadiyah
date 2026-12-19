@@ -1,0 +1,88 @@
+/* Animasi dasbor demo. Berbeda dari laporan: layar berganti lewat klik, jadi gerak dipicu oleh
+   elemen yang baru dipasang (CSS animation berjalan saat elemen masuk DOM), tanpa observer.
+   Elemen yang hanya diperbarui Vue (angka simulasi, status, lebar bar) tidak ikut beranimasi ulang.
+   Hanya opacity dan transform; mati bila pengguna meminta gerak dikurangi. */
+
+@media(prefers-reduced-motion:no-preference) {
+  @keyframes d-up {
+    from {
+      opacity:0;
+      transform:translateY(12px);
+    }
+  }
+  @keyframes d-pop {
+    from {
+      opacity:0;
+      transform:translateY(10px) scale(.97);
+    }
+  }
+  @keyframes d-fade {
+    from {
+      opacity:0;
+    }
+  }
+  @keyframes d-toast {
+    from {
+      opacity:0;
+      transform:translate(-50%,12px);
+    }
+  }
+
+  /* Ganti layar: judul, tab, dan isi masuk berurutan. */
+  #main>* {
+    animation:d-up .45s cubic-bezier(.2,.7,.2,1) both;
+  }
+  #main>*:nth-child(2) { animation-delay:.05s }
+  #main>*:nth-child(3) { animation-delay:.1s }
+  #main>*:nth-child(4) { animation-delay:.15s }
+  #main>*:nth-child(n+5) { animation-delay:.2s }
+
+  /* Kartu sesi dan kotak statistik bertahap. */
+  .sessions>* {
+    animation:d-up .5s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .sessions>*:nth-child(2) { animation-delay:.08s }
+  .sessions>*:nth-child(n+3) { animation-delay:.16s }
+  .stats>div {
+    animation:d-up .45s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .stats>div:nth-child(2) { animation-delay:.05s }
+  .stats>div:nth-child(3) { animation-delay:.1s }
+  .stats>div:nth-child(4) { animation-delay:.15s }
+  .stats>div:nth-child(5) { animation-delay:.2s }
+
+  /* Baris tabel: delapan baris pertama berjeda, sisanya muncul langsung supaya daftar panjang tidak terasa lambat. */
+  #rows tbody tr {
+    animation:d-fade .35s ease both;
+  }
+  #rows tbody tr:nth-child(n+9) { animation:none }
+  #rows tbody tr:nth-child(2) { animation-delay:.03s }
+  #rows tbody tr:nth-child(3) { animation-delay:.06s }
+  #rows tbody tr:nth-child(4) { animation-delay:.09s }
+  #rows tbody tr:nth-child(5) { animation-delay:.12s }
+  #rows tbody tr:nth-child(6) { animation-delay:.15s }
+  #rows tbody tr:nth-child(7) { animation-delay:.18s }
+  #rows tbody tr:nth-child(8) { animation-delay:.21s }
+
+  /* Bar progres meluncur saat angka simulasi berubah. */
+  .track div {
+    transition:width .6s cubic-bezier(.2,.7,.2,1);
+  }
+
+  /* Dialog dan notifikasi. Pembaca laporan layar penuh hanya memudar. */
+  dialog[open]:not(#reader) {
+    animation:d-pop .28s cubic-bezier(.2,.7,.2,1);
+  }
+  dialog[open]:not(#reader)::backdrop, #reader[open], #reader[open]::backdrop {
+    animation:d-fade .28s ease;
+  }
+  #toast:not(:empty) {
+    animation:d-toast .3s cubic-bezier(.2,.7,.2,1);
+  }
+}
+
+@media print {
+  #main>*, .sessions>*, .stats>div, #rows tbody tr, dialog {
+    animation:none!important;
+  }
+}
