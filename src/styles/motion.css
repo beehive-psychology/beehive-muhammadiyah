@@ -42,8 +42,14 @@
   .rv:not(.in) .levelRow .bar>span, .rv:not(.in) .row>div>.bar>div {
     transform:scaleX(0);
   }
-  /* Segmen grafik berisi teks: disapu dari kiri (clip-path) supaya angka tidak ikut tergencet. */
-  .rv:not(.in) #chart .bar {
+  /* Grafik kognitif: baris masuk bertahap, lalu segmen Atas, Rata-rata, Bawah tersapu dari kiri berurutan
+     (clip-path, supaya persen tidak tergencet). --r = urutan baris, --s = urutan segmen. Persen berhitung
+     lewat v-countup di CognitiveChart.vue memakai jeda yang sama. fill `backwards` agar transform tidak
+     tertahan dan geser baris (.cg-move) tetap berjalan. */
+  .rv:not(.in) #chart .row {
+    opacity:0;
+  }
+  .rv:not(.in) #chart .bar span {
     clip-path:inset(0 100% 0 0);
   }
   .rv:not(.in) .columns>div>div {
@@ -53,8 +59,32 @@
     transform-origin:left;
     animation:rv-x .8s cubic-bezier(.2,.7,.2,1) .15s both;
   }
-  .rv.in #chart .bar {
-    animation:rv-wipe .9s cubic-bezier(.2,.7,.2,1) .15s both;
+  .rv.in #chart .row {
+    animation:rv-up .45s cubic-bezier(.2,.7,.2,1) backwards;
+    animation-delay:calc(var(--r, 0) * 80ms);
+  }
+  .rv.in #chart .bar span {
+    animation:rv-wipe .55s cubic-bezier(.2,.7,.2,1) backwards;
+    animation-delay:calc(var(--r, 0) * 80ms + 150ms + var(--s, 0) * 170ms);
+  }
+
+  /* Ganti filter jenjang: baris tetap bergeser mulus, baris lama memudar keluar tanpa menahan tata letak,
+     baris baru masuk lewat animasi di atas (berjalan saat elemen dipasang). */
+  .cg {
+    position:relative;
+  }
+  .cg-move {
+    transition:transform .45s cubic-bezier(.2,.7,.2,1);
+  }
+  .cg-leave-active {
+    position:absolute;
+    left:0;
+    right:0;
+    transition:opacity .25s ease, transform .25s ease;
+  }
+  .cg-leave-to {
+    opacity:0;
+    transform:translateY(-6px);
   }
   .rv.in .columns>div>div {
     transform-origin:bottom;
@@ -82,6 +112,7 @@
   main>section.rv, main>section.rv * {
     opacity:1!important;
     transform:none!important;
+    clip-path:none!important;
     animation:none!important;
   }
 }

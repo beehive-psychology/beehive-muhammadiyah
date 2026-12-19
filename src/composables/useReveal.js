@@ -12,6 +12,7 @@ export function useReveal(selector = 'main > section') {
       for (const e of entries) {
         if (!e.isIntersecting) continue
         e.target.classList.add('in')
+        e.target.dispatchEvent(new Event('reveal'))
         observer.unobserve(e.target)
       }
     }, { rootMargin: '0px 0px -12% 0px' })
