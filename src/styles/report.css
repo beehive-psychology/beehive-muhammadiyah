@@ -377,6 +377,7 @@ main {
   margin-top:28px!important;
   border-top:5px solid var(--blue-accent);
   box-shadow:0 2px 18px #2233660a;
+  counter-reset:chapter;
 }
 
 article, section {
@@ -448,10 +449,6 @@ aside {
 .numbers b {
   display:block;
   line-height:1.2;
-}
-
-main {
-  counter-reset:chapter;
 }
 
 section h2:before {
@@ -539,9 +536,9 @@ section>select {
 
 @media print {
   @page {
-      size:A4;
-      margin:14mm;
-    }
+        size:A4;
+        margin:14mm;
+      }
   * {
     print-color-adjust:exact;
     -webkit-print-color-adjust:exact;
@@ -981,21 +978,21 @@ h1 i {
     animation:openRing .85s ease-out .18s both;
   }
   @keyframes openRing {
-      from {
-        transform:rotate(-28deg) scale(.87);
-        opacity:0;
+        from {
+          transform:rotate(-28deg) scale(.87);
+          opacity:0;
+        }
       }
-    }
   .st {
     animation:rise .7s cubic-bezier(.2,.7,.2,1) both;
     animation-delay:calc(var(--i) * 45ms);
   }
   @keyframes rise {
-      from {
-        opacity:0;
-        transform:translateY(10px);
+        from {
+          opacity:0;
+          transform:translateY(10px);
+        }
       }
-    }
 }
 
 @media print {
@@ -1283,6 +1280,8 @@ nav {
   white-space:nowrap;
   min-width:0!important;
   overflow:hidden;
+  container-type:inline-size;
+  height:32px;
 }
 
 @media(max-width:760px) {
@@ -1335,10 +1334,6 @@ nav {
   }
 }
 
-#chart .bar span {
-  container-type:inline-size;
-}
-
 #chart .bar span b {
   font-weight:600;
 }
@@ -1353,10 +1348,6 @@ nav {
   .lead h1 {
     font-size:clamp(30px,9vw,42px);
   }
-}
-
-#chart .bar span {
-  height:32px;
 }
 
 @media print {
