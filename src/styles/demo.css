@@ -5,9 +5,9 @@
 }
 
 body {
-  --ok:#0db986;      /* selesai, progres */
-  --danger:#c0392b;  /* galat, tidak mengikuti */
-  --bg:#f2eee5;
+  --ok:#0db986;
+  /* selesai, progres */ --danger:#c0392b;
+  /* galat, tidak mengikuti */ --bg:#f2eee5;
   --paper:#fffdf9;
   --ink:#0d1d36;
   --soft:#506581;
@@ -311,7 +311,6 @@ p {
 
 .stats {
   display:grid;
-  grid-template-columns:repeat(4,1fr);
   gap:15px;
 }
 
@@ -863,6 +862,7 @@ svg.i {
 }
 
 /* Aksesibilitas: fokus keyboard dan area sentuh */
+
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, [tabindex]:focus-visible {
   outline:3px solid var(--accent);
   outline-offset:2px;
