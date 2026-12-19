@@ -16,7 +16,9 @@ const json = (d, f) => JSON.parse(readFileSync(join(d, f), 'utf8'))
 const result = { texts: [], hashes: [], errors: [], shots: [], summary: {} }
 
 // teks
-const pick = o => Object.fromEntries(Object.entries(o).filter(([k]) => keep(k)))
+// Tanggal di hero/footer laporan kini mengikuti hari buka halaman, jadi dinormalkan agar tidak dianggap beda.
+const normTgl = s => typeof s === 'string' ? s.replace(/(EDISI 2025–2026\s*·\s*)[^\n]*?\d{4}/i, '$1<TGL>').replace(/(Rekap asesmen Muhammadiyah\s*·\s*)\d{1,2} \p{L}+ \d{4}/u, '$1<TGL>') : s
+const pick = o => Object.fromEntries(Object.entries(o).filter(([k]) => keep(k)).map(([k, v]) => [k, normTgl(v)]))
 const ta = pick(json(A, 'texts.json')), tb = pick(json(B, 'texts.json'))
 for (const k of new Set([...Object.keys(ta), ...Object.keys(tb)])) {
   if (!(k in tb)) result.texts.push({ key: k, issue: 'hilang di baru' })
