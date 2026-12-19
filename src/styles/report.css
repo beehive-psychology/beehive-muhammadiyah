@@ -8,12 +8,17 @@
 
 /* ===== 1. Dasar ===== */
 
+@media(prefers-reduced-motion:no-preference) {
+  html {
+    scroll-behavior:smooth;
+  }
+}
+
 * {
   box-sizing:border-box;
 }
 
 html {
-  scroll-behavior:smooth;
   scroll-padding-top:100px;
 }
 
